@@ -1,0 +1,106 @@
+@inject ContentStore Store
+@{
+    var c = Store.Current;
+    var home = ViewData["Home"] is true;
+    // На главной пункты меню ведут к разделам и подсвечиваются при прокрутке, на других страницах — на главную
+    var prefix = home ? "" : "/";
+    var title = ViewData["Title"] as string ?? c.Profile.Title.Ru;
+    var description = ViewData["Description"] as string ?? c.Profile.Description.Ru;
+    var nav = new (string Hash, L Text)[]
+    {
+        ("cases", new L("Проекты", "Projects")),
+        ("experience", new L("Опыт", "Experience")),
+        ("about", new L("Обо мне", "About")),
+        ("contacts", new L("Контакты", "Contact")),
+    };
+    var hasTelegram = !string.IsNullOrWhiteSpace(c.Links.Telegram);
+    var url = Context.Request.Scheme + "://" + Context.Request.Host + Context.Request.Path;
+}
+<!doctype html>
+<html lang="ru">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>@title</title>
+<meta name="description" content="@description">
+<meta property="og:type" content="website">
+<meta property="og:title" content="@title">
+<meta property="og:description" content="@description">
+<meta property="og:url" content="@url">
+@if (Store.HasOgImage)
+{
+<meta property="og:image" content="@(Context.Request.Scheme + "://" + Context.Request.Host)/img/og.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta name="twitter:card" content="summary_large_image">
+}
+<meta name="theme-color" content="#F8F8F6" media="(prefers-color-scheme: light)">
+<meta name="theme-color" content="#141413" media="(prefers-color-scheme: dark)">
+<link rel="icon" href="/favicon.svg" type="image/svg+xml">
+<script>document.documentElement.classList.add('js');try{var t=localStorage.getItem('pf-theme');if(t)document.documentElement.dataset.theme=t;if(localStorage.getItem('pf-lang')==='en')document.documentElement.lang='en'}catch(e){}</script>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Inter+Tight:wght@400;500;600;700&family=IBM+Plex+Mono:wght@400;500&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="~/css/site.css" asp-append-version="true">
+</head>
+<body id="top">
+<header class="site">
+  <div class="wrap">
+    <a class="name" href="/#top" l="@c.Profile.Name"></a>
+    <nav class="nav" aria-label="Разделы">
+      @foreach (var n in nav)
+      {
+        if (home)
+        {
+          <a href="#@n.Hash" data-spy l="@n.Text"></a>
+        }
+        else
+        {
+          <a href="@(prefix)#@n.Hash" l="@n.Text"></a>
+        }
+      }
+    </nav>
+    <div class="controls">
+      <button class="lang" type="button"><span class="on" data-l="ru">RU</span><i>/</i><span data-l="en">EN</span></button>
+      <button class="theme" type="button" aria-label="Включить тёмную тему">
+        <svg class="moon" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3a6 6 0 0 0 9 9 9 9 0 1 1-9-9Z"/></svg>
+        <svg class="sun" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="4"/><path d="M12 2v2M12 20v2M4.93 4.93l1.41 1.41M17.66 17.66l1.41 1.41M2 12h2M20 12h2M6.34 17.66l-1.41 1.41M19.07 4.93l-1.41 1.41"/></svg>
+      </button>
+      <button class="menu-btn" type="button" aria-label="Меню" aria-expanded="false" aria-controls="menu">
+        <svg class="bars" viewBox="0 0 24 24" aria-hidden="true"><path d="M4 7h16M4 12h16M4 17h16"/></svg>
+        <svg class="x" viewBox="0 0 24 24" aria-hidden="true"><path d="M18 6 6 18M6 6l12 12"/></svg>
+      </button>
+    </div>
+  </div>
+</header>
+<div class="menu" id="menu">
+  <nav aria-label="Разделы">
+    @for (var i = 0; i < nav.Length; i++)
+    {
+      if (home)
+      {
+        <a href="#@nav[i].Hash" data-spy style="--i:@i" l="@nav[i].Text"></a>
+      }
+      else
+      {
+        <a href="@(prefix)#@nav[i].Hash" style="--i:@i" l="@nav[i].Text"></a>
+      }
+    }
+  </nav>
+  @if (hasTelegram)
+  {
+    <a class="btn primary" style="--i:4;justify-content:center" href="@c.Links.Telegram" target="_blank" rel="noopener" title="Telegram">@Icons.Telegram<span l="@(new L("Написать мне", "Message me"))"></span></a>
+  }
+  else
+  {
+    <a class="btn primary" style="--i:4;justify-content:center" href="@(prefix)#contacts" l="@(new L("Связаться со мной", "Get in touch"))"></a>
+  }
+</div>
+
+<main>
+@RenderBody()
+</main>
+<footer class="wrap"><p class="foot" l="@(new L("© " + DateTime.UtcNow.Year + " " + c.Profile.Name.Ru, "© " + DateTime.UtcNow.Year + " " + c.Profile.Name.En))"></p></footer>
+<script src="~/js/site.js" asp-append-version="true"></script>
+</body>
+</html>

@@ -1,0 +1,46 @@
+@inject ContentStore Store
+@{
+    var c = Store.Current;
+    var k = c.Home.Contacts;
+    var links = c.Links;
+}
+<section id="contacts" class="wrap sec contacts" data-reveal aria-labelledby="contacts-title">
+  <h2 id="contacts-title" data-split>
+    @for (var i = 0; i < k.TitleLines.Count; i++)
+    {
+      <span class="line"><span l="@(i < k.TitleLines.Count - 1 ? k.TitleLines[i].Append(" ") : k.TitleLines[i])"></span></span>
+    }
+  </h2>
+  <p class="lead fade" style="--i:2" l="@k.Lead"></p>
+  <div class="contact-row fade" style="--i:3">
+    @if (!string.IsNullOrWhiteSpace(links.Telegram) || !string.IsNullOrWhiteSpace(links.GitHub))
+    {
+      <div class="socials">
+        @if (!string.IsNullOrWhiteSpace(links.Telegram))
+        {
+          <a class="btn primary icon" href="@links.Telegram" target="_blank" rel="noopener" aria-label="Telegram" title="Telegram">@Icons.Telegram</a>
+        }
+        @if (!string.IsNullOrWhiteSpace(links.GitHub))
+        {
+          <a class="btn ghost icon" href="@links.GitHub" target="_blank" rel="noopener" aria-label="GitHub" title="GitHub">@Icons.GitHub</a>
+        }
+      </div>
+    }
+    @if (!string.IsNullOrWhiteSpace(links.Email))
+    {
+      <button class="copy tlink" type="button" data-copy="@links.Email">@links.Email<output aria-live="polite" l="@(new L("Скопировано", "Copied"))"></output></button>
+    }
+    @if (!string.IsNullOrWhiteSpace(links.LinkedIn))
+    {
+      <a class="tlink" href="@links.LinkedIn" target="_blank" rel="noopener">LinkedIn</a>
+    }
+    @if (Store.HasCv)
+    {
+      <a class="tlink" href="/cv" download l="@(new L("Резюме PDF", "CV, PDF"))"></a>
+    }
+    @foreach (var x in links.Extra)
+    {
+      <a class="tlink" href="@x.Url" target="_blank" rel="noopener" l="@x.Label"></a>
+    }
+  </div>
+</section>

@@ -1,0 +1,116 @@
+@page "/projects/{slug}"
+@model ProjectModel
+@inject ContentStore Store
+@{
+    var p = Model.Project!;
+    var next = Model.Next;
+    ViewData["Title"] = p.Name.Ru + ": " + p.TitleResult.Ru + " — " + Store.Current.Profile.Name.Ru;
+    ViewData["Description"] = p.Summary.Ru;
+}
+<section class="case-top wrap" data-enter aria-labelledby="case-title">
+  <a class="tlink fade" style="--i:0" href="/#cases">@Icons.ArrowBack<span l="@(new L("Все проекты", "All projects"))"></span></a>
+  <h1 id="case-title" data-split>
+    <span class="line"><span l="@p.TitleLead.Append(" ")"></span></span>
+    <span class="line"><span class="result" l="@p.TitleResult"></span></span>
+  </h1>
+  @if (p.Facts.Count > 0)
+  {
+    <dl class="facts ruled">
+      @for (var i = 0; i < p.Facts.Count; i++)
+      {
+        <div class="fade" style="--i:@(i + 1)"><dt l="@p.Facts[i].Label"></dt><dd l="@p.Facts[i].Value"></dd></div>
+      }
+    </dl>
+  }
+  @if (p.Links.Count > 0)
+  {
+    <div class="case-links btns fade" style="--i:6">
+      @for (var i = 0; i < p.Links.Count; i++)
+      {
+        <a class="btn @(i == 0 ? "primary" : "ghost")" href="@p.Links[i].Url" target="_blank" rel="noopener"><span l="@p.Links[i].Label"></span>@Icons.External</a>
+      }
+    </div>
+  }
+</section>
+
+<div class="case-body wrap">
+  <nav class="toc" aria-label="Оглавление">
+    <span class="mono" l="@(new L("на странице", "on this page"))"></span>
+    @foreach (var s in p.Sections)
+    {
+      <a href="#@s.Id" data-spy l="@s.Title"></a>
+    }
+  </nav>
+  <article class="prose">
+    @foreach (var s in p.Sections)
+    {
+      <section id="@s.Id">
+        <h2 l="@s.Title"></h2>
+        @foreach (var para in s.Paragraphs)
+        {
+          <p l="@para"></p>
+        }
+        @if (s.Quote is not null)
+        {
+          <blockquote l="@s.Quote"></blockquote>
+        }
+        @if (s.Steps.Count > 0)
+        {
+          <ol class="steps">
+            @foreach (var st in s.Steps)
+            {
+              <li><div><b l="@st.Title"></b><span l="@(st.Why is null ? st.Text : st.Text.Append(" "))"></span>@if (st.Why is not null) {<i l="@st.Why"></i>}</div></li>
+            }
+          </ol>
+        }
+        @if (s.List.Count > 0)
+        {
+          <ul class="plain">
+            @foreach (var li in s.List)
+            {
+              <li l="@li"></li>
+            }
+          </ul>
+        }
+        @if (s.Flow is not null)
+        {
+          <figure class="wide" data-reveal>
+            <button class="zoom" type="button" aria-label="Открыть схему на весь экран">
+              <div class="flow">
+                @for (var i = 0; i < s.Flow.Nodes.Count; i++)
+                {
+                  var n = s.Flow.Nodes[i];
+                  if (i > 0)
+                  {
+                    <i class="arrow" style="--i:@(i * 2 - 1)"></i>
+                  }
+                  <div class="node @(i == s.Flow.Nodes.Count - 1 ? "end" : "") fade" style="--i:@(i * 2)"><b l="@n.Title"></b><span l="@n.Text"></span></div>
+                }
+              </div>
+            </button>
+            <figcaption l="@s.Flow.Caption"></figcaption>
+          </figure>
+        }
+        @if (s.Tags.Count > 0)
+        {
+          <p class="tags">@foreach (var t in s.Tags) {<span>@t</span>}</p>
+        }
+        @if (s.Note is not null)
+        {
+          <p class="note"><span class="mono" l="@(new L("заметка", "note"))"></span><span l="@s.Note"></span></p>
+        }
+      </section>
+    }
+
+    @if (next is not null)
+    {
+      <a class="next ruled wide" href="/projects/@next.Slug" data-reveal>
+        <span class="mono fade" l="@(new L("следующий проект", "next project"))"></span>
+        <h2 class="title" data-split style="--d:120ms"><span l="@next.TitleLead.Append(" ")"></span><span class="result" l="@next.TitleResult"></span></h2>
+        <span class="more fade" style="--i:3"><b l="@(new L("Подробнее", "Read more"))"></b>@Icons.Arrow</span>
+      </a>
+    }
+  </article>
+</div>
+
+<partial name="_Contacts" />

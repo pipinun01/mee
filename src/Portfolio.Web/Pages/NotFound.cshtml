@@ -1,0 +1,18 @@
+@page "/not-found"
+@model NotFoundModel
+@inject ContentStore Store
+@{
+    ViewData["Title"] = "Страница не найдена — " + Store.Current.Profile.Name.Ru;
+}
+<section class="lost wrap" data-enter aria-labelledby="lost-title">
+  <p class="mono fade" style="--i:0" l="@(new L("ошибка 404", "error 404"))"></p>
+  <h1 id="lost-title" data-split>
+    <span class="line"><span l="@(new L("Такой страницы ", "This page "))"></span></span>
+    <span class="line"><span l="@(new L("здесь нет", "isn't here"))"></span></span>
+  </h1>
+  <p class="lead fade" style="--i:2" l="@(new L("Возможно, ссылка устарела или в адресе опечатка. Проекты и контакты на главной.", "The link may be out of date or mistyped. Projects and contacts are on the home page."))"></p>
+  <div class="btns fade" style="--i:3">
+    <a class="btn primary" href="/"><span l="@(new L("На главную", "Go to home page"))"></span>@Icons.Arrow</a>
+    <a class="btn ghost" href="/#cases" l="@(new L("Смотреть проекты", "See the projects"))"></a>
+  </div>
+</section>

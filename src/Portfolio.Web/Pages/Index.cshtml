@@ -1,0 +1,167 @@
+@page "/"
+@model IndexModel
+@inject ContentStore Store
+@{
+    var c = Store.Current;
+    var h = c.Home;
+    ViewData["Home"] = true;
+    var projects = c.Published.ToList();
+    var hasTelegram = !string.IsNullOrWhiteSpace(c.Links.Telegram);
+}
+<section class="hero wrap" data-enter aria-labelledby="hero-title">
+  <p class="role fade" style="--i:0" l="@c.Profile.Role"></p>
+  <h1 id="hero-title" data-split>
+    @for (var i = 0; i < h.HeroLines.Count; i++)
+    {
+      <span class="line"><span l="@(i < h.HeroLines.Count - 1 ? h.HeroLines[i].Append(" ") : h.HeroLines[i])"></span></span>
+    }
+  </h1>
+  <div class="hero-low">
+    <div class="btns fade" style="--i:1">
+      @if (hasTelegram)
+      {
+        <a class="btn primary" href="@c.Links.Telegram" target="_blank" rel="noopener" title="Telegram">@Icons.Telegram<span l="@(new L("Написать мне", "Message me"))"></span></a>
+      }
+      else
+      {
+        <a class="btn primary" href="#contacts">@Icons.Send<span l="@(new L("Связаться со мной", "Get in touch"))"></span></a>
+      }
+      @if (Store.HasCv)
+      {
+        <a class="btn ghost" href="/cv" download>@Icons.Download<span l="@(new L("Скачать резюме", "Download CV"))"></span></a>
+      }
+      else
+      {
+        <a class="btn ghost" href="#cases">@Icons.Arrow<span l="@(new L("Посмотреть проекты", "See the projects"))"></span></a>
+      }
+    </div>
+    <div class="stats ruled">
+      @for (var i = 0; i < Model.Stats.Count; i++)
+      {
+        var s = Model.Stats[i];
+        <div class="stat fade" style="--i:@(i + 2)"><b class="num" data-count="@s.Value">@s.Value</b><span l="@s.Label"></span></div>
+      }
+    </div>
+  </div>
+  @if (Store.HasPhoto)
+  {
+    <figure class="photo ph"><img src="/@c.Profile.Photo" alt="@(c.Profile.PhotoAlt?.Ru ?? c.Profile.Name.Ru)" width="464" height="580"></figure>
+  }
+  else
+  {
+    <figure class="photo ph" aria-hidden="true">@Icons.Image</figure>
+  }
+</section>
+
+<section id="cases" class="wrap" aria-labelledby="cases-title">
+  <div class="sec-head" data-reveal="now">
+    <h2 id="cases-title" class="giant" data-split><span l="@h.Projects.Title"></span></h2>
+    <p class="fade" l="@h.Projects.Note"></p>
+  </div>
+  <div class="cards">
+    @for (var i = 0; i < projects.Count; i++)
+    {
+      var p = projects[i];
+      var featured = i == 0;
+      <a class="card @(featured ? "" : "sm text") ruled" href="/projects/@p.Slug" data-reveal>
+        <div class="card-meta fade" style="--i:0">
+          <span l="@(new L(p.Name.Ru + "  /  " + p.Role.Ru, p.Name.En + "  /  " + p.Role.En))"></span>
+          <span class="tags"><span l="@p.Status"></span></span>
+        </div>
+        <div class="card-body">
+          <div class="card-text">
+            @if (featured)
+            {
+              <h3 class="title" data-split style="--d:160ms">
+                <span class="line"><span l="@p.TitleLead"></span></span>
+                <span class="line"><span class="result" l="@p.TitleResult"></span></span>
+              </h3>
+            }
+            else
+            {
+              <h3 class="title" data-split style="--d:160ms"><span l="@p.TitleLead.Append(" ")"></span><span class="result" l="@p.TitleResult"></span></h3>
+            }
+            <p class="problem fade" style="--i:3" l="@p.Summary"></p>
+            <span class="more fade" style="--i:4"><b l="@(new L("Подробнее", "Read more"))"></b>@Icons.Arrow</span>
+          </div>
+          @if (featured)
+          {
+            <div class="chart card-facts">
+              <p class="mono fade" style="--i:1" l="@(new L("О проекте", "About the project"))"></p>
+              <dl>
+                @for (var f = 0; f < p.Facts.Count; f++)
+                {
+                  <div class="fade" style="--i:@(f + 2)"><dt l="@p.Facts[f].Label"></dt><dd l="@p.Facts[f].Value"></dd></div>
+                }
+              </dl>
+            </div>
+          }
+        </div>
+      </a>
+    }
+  </div>
+</section>
+
+<section id="experience" class="wrap sec" aria-labelledby="xp-title">
+  <div class="sec-head" data-reveal>
+    <h2 id="xp-title" class="giant" data-split><span l="@h.Experience.Title"></span></h2>
+    <p class="fade" l="@h.Experience.Note"></p>
+  </div>
+  <ol>
+    @foreach (var j in c.Jobs)
+    {
+      <li class="xp-row ruled" data-reveal>
+        <span class="mono fade" style="--i:0" l="@j.Period"></span>
+        <div class="fade" style="--i:1">
+          <h3 class="xp-role" l="@(new L(j.Role.Ru + ", " + j.Company, j.Role.En + ", " + j.Company))"></h3>
+          @foreach (var para in j.Text)
+          {
+            <p l="@para"></p>
+          }
+          @if (j.Tags.Count > 0)
+          {
+            <p class="xp-tags tags">@foreach (var t in j.Tags) {<span>@t</span>}</p>
+          }
+        </div>
+      </li>
+    }
+  </ol>
+</section>
+
+<section id="about" class="wrap sec" aria-labelledby="about-title">
+  <div class="sec-head" data-reveal>
+    <h2 id="about-title" class="giant" data-split><span l="@h.About.Title"></span></h2>
+    <p class="fade" l="@h.About.Note"></p>
+  </div>
+  <div class="about">
+    <div class="about-text" data-reveal>
+      <p class="lead fade" style="--i:0" l="@h.AboutBody.Lead"></p>
+      @for (var i = 0; i < h.AboutBody.Paragraphs.Count; i++)
+      {
+        <p class="fade" style="--i:@(i + 1)" l="@h.AboutBody.Paragraphs[i]"></p>
+      }
+    </div>
+    <aside class="about-side">
+      <div data-reveal>
+        <h3 class="sub fade" l="@h.AboutBody.DoesTitle"></h3>
+        <ul class="does fade" style="--i:1">
+          @foreach (var d in h.AboutBody.Does)
+          {
+            <li><b l="@d.Title"></b><span l="@d.Text"></span></li>
+          }
+        </ul>
+      </div>
+      <div data-reveal>
+        <h3 class="sub fade" l="@h.AboutBody.StackTitle"></h3>
+        <dl class="stack fade" style="--i:1">
+          @foreach (var s in h.AboutBody.Stack)
+          {
+            <div><dt l="@s.Label"></dt><dd>@s.Items</dd></div>
+          }
+        </dl>
+      </div>
+    </aside>
+  </div>
+</section>
+
+<partial name="_Contacts" />

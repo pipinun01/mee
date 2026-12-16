@@ -1,0 +1,954 @@
+{
+  "profile": {
+    "name": "Sarvar",
+    "role": {
+      "ru": "C# / .NET backend-разработчик · Узбекистан",
+      "en": "C# / .NET backend developer · Uzbekistan"
+    },
+    "title": {
+      "ru": "Sarvar — C#/.NET backend-разработчик",
+      "en": "Sarvar — C#/.NET backend developer"
+    },
+    "description": {
+      "ru": "C#/.NET-разработчик из Узбекистана. Работаю с backend-системами, API, базами данных и интеграциями. Имею опыт коммерческой разработки корпоративного ПО и создаю собственные цифровые продукты.",
+      "en": "C#/.NET developer from Uzbekistan. I work on backend systems, APIs, databases and integrations, with commercial experience in enterprise software, and I build my own digital products."
+    },
+    "careerStart": "2022-10-01",
+    "photo": "img/portrait.jpg",
+    "photoAlt": {
+      "ru": "Портрет Sarvar",
+      "en": "Portrait of Sarvar"
+    }
+  },
+  "links": {
+    "telegram": "https://t.me/pipinun",
+    "email": "",
+    "gitHub": "",
+    "linkedIn": "",
+    "cv": "files/cv.pdf",
+    "extra": [
+      {
+        "label": {
+          "ru": "Сайт Tikuv",
+          "en": "Tikuv website"
+        },
+        "url": "https://tikuv.esar.uz/ru/"
+      }
+    ],
+    "github": "https://github.com/pipinun01"
+  },
+  "home": {
+    "heroLines": [
+      {
+        "ru": "Превращаю идеи",
+        "en": "I turn ideas"
+      },
+      {
+        "ru": "в работающие цифровые",
+        "en": "into working digital"
+      },
+      {
+        "ru": "решения",
+        "en": "solutions"
+      }
+    ],
+    "stats": [
+      {
+        "auto": "careerYears",
+        "label": {
+          "ru": [
+            "год в коммерческой разработке",
+            "года в коммерческой разработке",
+            "лет в коммерческой разработке"
+          ],
+          "en": [
+            "year of commercial development",
+            "years of commercial development"
+          ]
+        }
+      },
+      {
+        "value": 3,
+        "label": {
+          "ru": [
+            "компания",
+            "компании",
+            "компаний"
+          ],
+          "en": [
+            "company",
+            "companies"
+          ]
+        }
+      },
+      {
+        "auto": "projects",
+        "label": {
+          "ru": [
+            "свой проект",
+            "своих проекта",
+            "своих проектов"
+          ],
+          "en": [
+            "own project",
+            "own projects"
+          ]
+        }
+      }
+    ],
+    "projects": {
+      "title": {
+        "ru": "Проекты",
+        "en": "Projects"
+      },
+      "note": {
+        "ru": "Свои проекты: проблема → подход → статус",
+        "en": "My own projects: problem → approach → status"
+      }
+    },
+    "experience": {
+      "title": {
+        "ru": "Опыт",
+        "en": "Experience"
+      },
+      "note": {
+        "ru": "От нового к старому",
+        "en": "Newest first"
+      }
+    },
+    "about": {
+      "title": {
+        "ru": "Обо мне",
+        "en": "About"
+      },
+      "note": {
+        "ru": "Как я работаю",
+        "en": "How I work"
+      }
+    },
+    "aboutBody": {
+      "lead": {
+        "ru": "Мне нравится разбираться в том, как устроены процессы, находить повторяющиеся проблемы и превращать их в понятные программные решения.",
+        "en": "I like figuring out how processes work, spotting the problems that keep coming back and turning them into clear software."
+      },
+      "paragraphs": [
+        {
+          "ru": "Я C#/.NET-разработчик из Узбекистана. Коммерческой разработкой занимаюсь с октября 2022 года: сначала электронный документооборот и электронные счета-фактуры, теперь backend-компоненты решений для парковочной инфраструктуры.",
+          "en": "I'm a C#/.NET developer from Uzbekistan. I've worked in commercial development since October 2022: first electronic document management and e-invoicing, now backend components for parking infrastructure."
+        },
+        {
+          "ru": "Я выбрал backend, потому что мне интересна внутренняя логика приложений: данные, правила, взаимодействие сервисов и то, как отдельные компоненты складываются в единую систему.",
+          "en": "I chose backend because I'm interested in what happens inside an application: data, rules, how services talk to each other and how separate parts add up to one system."
+        },
+        {
+          "ru": "Параллельно создаю собственные продукты. Это помогает смотреть на программное обеспечение с нескольких сторон: как разработчик, как пользователь и как человек, который отвечает за развитие продукта.",
+          "en": "Alongside my job I build my own products. It lets me look at software from several sides: as a developer, as a user and as the person responsible for where the product goes next."
+        },
+        {
+          "ru": "Я хочу не просто писать код по готовому описанию, а понимать, зачем создаётся продукт, кому он нужен и как сделать его полезным.",
+          "en": "I don't want to just write code to a spec. I want to understand why a product exists, who needs it and how to make it useful."
+        }
+      ],
+      "doesTitle": {
+        "ru": "Чем занимаюсь",
+        "en": "What I do"
+      },
+      "does": [
+        {
+          "title": {
+            "ru": "Backend-разработка",
+            "en": "Backend development"
+          },
+          "text": {
+            "ru": "Серверная логика приложений, API и компоненты, на которых работают цифровые продукты.",
+            "en": "Server-side application logic, APIs and the components digital products run on."
+          }
+        },
+        {
+          "title": {
+            "ru": "Интеграции и данные",
+            "en": "Integrations and data"
+          },
+          "text": {
+            "ru": "Базы данных, внешние сервисы и взаимодействие между компонентами системы.",
+            "en": "Databases, external services and the way parts of a system talk to each other."
+          }
+        },
+        {
+          "title": {
+            "ru": "Собственные продукты",
+            "en": "My own products"
+          },
+          "text": {
+            "ru": "Развиваю SaaS-идеи и изучаю, как технологии могут упрощать реальные бизнес-процессы.",
+            "en": "I develop SaaS ideas and look at how technology can simplify real business processes."
+          }
+        }
+      ],
+      "stackTitle": {
+        "ru": "Чем работаю",
+        "en": "What I work with"
+      },
+      "stack": [
+        {
+          "label": {
+            "ru": "Основной стек",
+            "en": "Main stack"
+          },
+          "items": "C#, .NET, ASP.NET Core, Entity Framework Core, SQL Server, PostgreSQL"
+        },
+        {
+          "label": {
+            "ru": "В коммерческих проектах",
+            "en": "In commercial projects"
+          },
+          "items": "ASP.NET Core MVC, Web API, RabbitMQ, gRPC, Elasticsearch, Swagger, Scalar, Postman"
+        },
+        {
+          "label": {
+            "ru": "В своих проектах",
+            "en": "In my own projects"
+          },
+          "items": "React, TypeScript, Vite, Tailwind CSS, Linux, Docker, VPS"
+        }
+      ]
+    },
+    "contacts": {
+      "titleLines": [
+        {
+          "ru": "Давайте",
+          "en": "Let's"
+        },
+        {
+          "ru": "поговорим",
+          "en": "talk"
+        }
+      ],
+      "lead": {
+        "ru": "Если вам нужен C#/.NET-разработчик для backend-системы, API, интеграций или корпоративного приложения — буду рад обсудить задачу. Открыт и к разговору с владельцами бизнеса об автоматизации рабочих процессов.",
+        "en": "If you need a C#/.NET developer for a backend system, APIs, integrations or an enterprise application, I'd be glad to discuss the task. I'm also happy to talk with business owners about automating their workflows."
+      }
+    }
+  },
+  "jobs": [
+    {
+      "period": {
+        "ru": "с июня 2026",
+        "en": "June 2026 — now"
+      },
+      "company": "UZINFOCOM",
+      "role": "C# / .NET Developer",
+      "text": [
+        {
+          "ru": "Участвую в backend-разработке корпоративной системы автоматизации парковочных процессов. Предметная область — обработка событий от оборудования, распознавание номерных знаков и контроль доступа.",
+          "en": "I work on the backend of an enterprise system that automates parking. The domain covers events from hardware, licence plate recognition and access control."
+        }
+      ],
+      "tags": [
+        "C#",
+        ".NET 10",
+        "PostgreSQL",
+        "Entity Framework Core",
+        "Elasticsearch"
+      ]
+    },
+    {
+      "period": {
+        "ru": "февраль — май 2026",
+        "en": "February — May 2026"
+      },
+      "company": "Lekko",
+      "role": "C# / .NET Developer",
+      "text": [
+        {
+          "ru": "Развивал практические навыки backend-разработки на C# и .NET в задачах коммерческого программного проекта и расширил опыт командной разработки.",
+          "en": "Built on my backend skills in C# and .NET on a commercial software project and gained more experience working in a team."
+        }
+      ],
+      "tags": [
+        "C#",
+        ".NET"
+      ]
+    },
+    {
+      "period": {
+        "ru": "октябрь 2022 — февраль 2026",
+        "en": "October 2022 — February 2026"
+      },
+      "company": "BePro",
+      "role": "C# / .NET Developer",
+      "text": [
+        {
+          "ru": "Работал над высоконагруженной корпоративной системой электронного документооборота и электронных счетов-фактур.",
+          "en": "Worked on a high-load enterprise system for electronic document management and e-invoicing."
+        },
+        {
+          "ru": "Основное направление моей работы — backend-разработка и повышение производительности системы. Я занимался не только реализацией функциональности, но и улучшением скорости обработки операций, отзывчивости приложения и стабильности работы под нагрузкой. Также занимался интеграциями с внешними сервисами Soliq и E-Imzo.",
+          "en": "My main focus was backend development and system performance. Beyond building features, I worked on faster processing of operations, application responsiveness and stability under load. I also worked on integrations with the external Soliq and E-Imzo services."
+        },
+        {
+          "ru": "В процессе работы уделял внимание устранению узких мест, оптимизации серверной логики и взаимодействия с базами данных. Целью было сделать систему более производительной, чтобы операции выполнялись быстрее, приложение оставалось отзывчивым и не зависало при выполнении рабочих сценариев.",
+          "en": "I focused on removing bottlenecks and optimizing server-side logic and database access. The goal was a faster system: operations completing sooner, and the application staying responsive without freezing during everyday work."
+        },
+        {
+          "ru": "Ключевой результат: существенное улучшение производительности и отзывчивости системы благодаря проведённым оптимизациям.",
+          "en": "Key result: a significant improvement in system performance and responsiveness thanks to these optimizations."
+        }
+      ],
+      "tags": [
+        "C#",
+        "ASP.NET Core",
+        "Entity Framework Core",
+        "Microsoft SQL Server",
+        "RabbitMQ",
+        "gRPC",
+        "Elasticsearch"
+      ]
+    }
+  ],
+  "projects": [
+    {
+      "slug": "tikuv",
+      "name": "Tikuv",
+      "role": {
+        "ru": "создатель и разработчик",
+        "en": "creator and developer"
+      },
+      "status": {
+        "ru": "сайт и демо",
+        "en": "website and demo"
+      },
+      "titleLead": {
+        "ru": "Tikuv:",
+        "en": "Tikuv:"
+      },
+      "titleResult": {
+        "ru": "работа швейного цеха в цифровом виде",
+        "en": "a sewing workshop's work, made digital"
+      },
+      "summary": {
+        "ru": "В небольших мастерских сведения о заказах, операциях и выполненной работе живут в бумажных записях, сообщениях и устных договорённостях. Чем больше людей и операций, тем труднее руководителю видеть общую картину.",
+        "en": "In small workshops, information about orders, operations and finished work lives in paper notes, messages and verbal agreements. The more people and operations there are, the harder it is for a manager to see the whole picture."
+      },
+      "facts": [
+        {
+          "label": {
+            "ru": "тип",
+            "en": "type"
+          },
+          "value": {
+            "ru": "собственный продукт",
+            "en": "own product"
+          }
+        },
+        {
+          "label": {
+            "ru": "для кого",
+            "en": "for"
+          },
+          "value": {
+            "ru": "швейные мастерские и производства в Узбекистане",
+            "en": "sewing workshops and factories in Uzbekistan"
+          }
+        },
+        {
+          "label": {
+            "ru": "ключевая идея",
+            "en": "key idea"
+          },
+          "value": {
+            "ru": "QR-коды связывают цех и систему",
+            "en": "QR codes link the shop floor to the system"
+          }
+        },
+        {
+          "label": {
+            "ru": "роль",
+            "en": "role"
+          },
+          "value": {
+            "ru": "идея, разработка, демонстрации",
+            "en": "idea, development, demos"
+          }
+        },
+        {
+          "label": {
+            "ru": "статус",
+            "en": "status"
+          },
+          "value": {
+            "ru": "публичный сайт и демо-версия",
+            "en": "public website and demo"
+          }
+        }
+      ],
+      "links": [
+        {
+          "label": {
+            "ru": "Сайт продукта",
+            "en": "Product website"
+          },
+          "url": "https://tikuv.esar.uz/ru/"
+        },
+        {
+          "label": {
+            "ru": "Демо",
+            "en": "Demo"
+          },
+          "url": "https://test.tikuv.esar.uz/"
+        }
+      ],
+      "sections": [
+        {
+          "id": "problem",
+          "title": {
+            "ru": "Проблема",
+            "en": "Problem"
+          },
+          "paragraphs": [
+            {
+              "ru": "В небольших производствах сведения о заказах, операциях и выполненной работе хранятся в бумажных записях, сообщениях и устных договорённостях. Когда сотрудников и операций становится больше, руководителю всё сложнее поддерживать единую картину происходящего.",
+              "en": "In small workshops, information about orders, operations and finished work is kept in paper notes, messages and verbal agreements. As the number of people and operations grows, it gets harder for a manager to keep one clear picture of what is going on."
+            },
+            {
+              "ru": "При разрозненном учёте сложнее быстро понять:",
+              "en": "With scattered records it is hard to answer quickly:"
+            }
+          ],
+          "list": [
+            {
+              "ru": "кому передана конкретная работа;",
+              "en": "who a particular piece of work was handed to;"
+            },
+            {
+              "ru": "на каком этапе находится партия;",
+              "en": "what stage a batch is at;"
+            },
+            {
+              "ru": "какие операции уже выполнены и что ещё предстоит;",
+              "en": "which operations are done and what is still left;"
+            },
+            {
+              "ru": "как связать выполненную работу с учётом.",
+              "en": "how to tie finished work to the records."
+            }
+          ]
+        },
+        {
+          "id": "approach",
+          "title": {
+            "ru": "Подход",
+            "en": "Approach"
+          },
+          "paragraphs": [
+            {
+              "ru": "Tikuv развивается как инструмент цифровой организации таких процессов. Один из элементов рабочего процесса — QR-коды: они служат точкой связи между физической работой на производстве и информацией в системе. Сотрудник использует QR-код, чтобы перейти к соответствующей записи или действию.",
+              "en": "Tikuv is growing into a tool for organising these processes digitally. One part of the workflow is QR codes: they link the physical work on the shop floor to the information in the system. An employee uses a QR code to get to the right record or action."
+            }
+          ],
+          "flow": {
+            "nodes": [
+              {
+                "title": {
+                  "ru": "Цех",
+                  "en": "Shop floor"
+                },
+                "text": {
+                  "ru": "работа идёт физически",
+                  "en": "the work happens physically"
+                }
+              },
+              {
+                "title": {
+                  "ru": "QR-код",
+                  "en": "QR code"
+                },
+                "text": {
+                  "ru": "сотрудник сканирует код",
+                  "en": "an employee scans the code"
+                }
+              },
+              {
+                "title": {
+                  "ru": "Система",
+                  "en": "System"
+                },
+                "text": {
+                  "ru": "нужная запись или действие",
+                  "en": "the right record or action"
+                }
+              }
+            ],
+            "caption": {
+              "ru": "Схема: QR-код связывает работу в цехе с записью в системе. Нажмите, чтобы открыть на весь экран.",
+              "en": "Diagram: a QR code links work on the floor to a record in the system. Click to open full screen."
+            }
+          }
+        },
+        {
+          "id": "role",
+          "title": {
+            "ru": "Моя роль",
+            "en": "My role"
+          },
+          "paragraphs": [
+            {
+              "ru": "Я создатель и разработчик Tikuv. Работа включает развитие идеи, проработку пользовательских сценариев, разработку программной части, подготовку демонстрационной версии, общение с представителями швейной отрасли и сбор обратной связи.",
+              "en": "I'm the creator and developer of Tikuv. The work covers shaping the idea, designing user scenarios, building the software, preparing the demo, talking to people in the sewing industry and collecting feedback."
+            },
+            {
+              "ru": "Приходится не только писать код, но и разбираться в реальном процессе: как устроена мастерская, кто передаёт работу, как взаимодействуют сотрудники и какая информация нужна руководителю.",
+              "en": "It's not only writing code. I also have to understand the real process: how a workshop is organised, who hands over work, how people interact and what information the manager needs."
+            }
+          ]
+        },
+        {
+          "id": "market",
+          "title": {
+            "ru": "Работа с рынком",
+            "en": "Working with the market"
+          },
+          "paragraphs": [
+            {
+              "ru": "Я показывал продукт потенциальным пользователям и обсуждал с ними особенности работы швейных мастерских. Также изучал возможности партнёрства с организациями, связанными со швейной отраслью.",
+              "en": "I've shown the product to potential users and discussed how their sewing workshops operate. I've also explored partnerships with organisations connected to the sewing industry."
+            }
+          ]
+        },
+        {
+          "id": "status",
+          "title": {
+            "ru": "Статус",
+            "en": "Status"
+          },
+          "paragraphs": [
+            {
+              "ru": "У продукта есть публичный сайт и демонстрационная среда.",
+              "en": "The product has a public website and a demo environment."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "slug": "debits",
+      "name": "Debits",
+      "role": {
+        "ru": "идея и разработка",
+        "en": "idea and development"
+      },
+      "status": {
+        "ru": "в разработке",
+        "en": "in development"
+      },
+      "titleLead": {
+        "ru": "Debits:",
+        "en": "Debits:"
+      },
+      "titleResult": {
+        "ru": "цифровая книга долгов для небольших магазинов",
+        "en": "a digital debt book for small shops"
+      },
+      "summary": {
+        "ru": "В небольших магазинах долги покупателей записывают в тетрадь, блокнот или переписку. Записи трудно искать, похожие имена легко перепутать, а несколько продавцов могут вести разные списки.",
+        "en": "Small shops record customer debts in notebooks or chat messages. The records are hard to search, similar names get mixed up and several sellers may keep separate lists."
+      },
+      "facts": [
+        {
+          "label": {
+            "ru": "тип",
+            "en": "type"
+          },
+          "value": {
+            "ru": "собственная продуктовая идея",
+            "en": "own product idea"
+          }
+        },
+        {
+          "label": {
+            "ru": "для кого",
+            "en": "for"
+          },
+          "value": {
+            "ru": "небольшие магазины и торговые точки",
+            "en": "small shops and stalls"
+          }
+        },
+        {
+          "label": {
+            "ru": "формат",
+            "en": "format"
+          },
+          "value": {
+            "ru": "Telegram-бот и Mini App",
+            "en": "Telegram bot and Mini App"
+          }
+        },
+        {
+          "label": {
+            "ru": "роль",
+            "en": "role"
+          },
+          "value": {
+            "ru": "идея, сценарии, архитектура, разработка",
+            "en": "idea, scenarios, architecture, development"
+          }
+        },
+        {
+          "label": {
+            "ru": "статус",
+            "en": "status"
+          },
+          "value": {
+            "ru": "в разработке",
+            "en": "in development"
+          }
+        }
+      ],
+      "sections": [
+        {
+          "id": "problem",
+          "title": {
+            "ru": "Проблема",
+            "en": "Problem"
+          },
+          "paragraphs": [
+            {
+              "ru": "В небольших торговых точках долги записывают в тетрадь, блокнот или переписку. Со временем записи трудно искать, похожие имена можно перепутать, история бывает неполной, а несколько сотрудников могут вести разные списки.",
+              "en": "Small shops record debts in notebooks or chat messages. Over time the records become hard to search, similar names get mixed up, the history is incomplete and several staff members may keep different lists."
+            },
+            {
+              "ru": "Debits не заменяет POS-систему или ERP. Он сосредоточен на одной повседневной задаче: записать, кто и сколько должен, и потом быстро найти эту информацию.",
+              "en": "Debits isn't a replacement for a POS or ERP system. It focuses on one everyday task: write down who owes how much, and find it again quickly later."
+            }
+          ]
+        },
+        {
+          "id": "approach",
+          "title": {
+            "ru": "Как это задумано",
+            "en": "How it's meant to work"
+          },
+          "steps": [
+            {
+              "title": {
+                "ru": "Запись текстом или голосом",
+                "en": "Text or voice entry"
+              },
+              "text": {
+                "ru": "Продавец будет писать или наговаривать сообщение боту в Telegram.",
+                "en": "The seller will type or dictate a message to a Telegram bot."
+              },
+              "why": {
+                "ru": "Почему: продавцу удобнее быстро записать операцию, не изучая учётную систему.",
+                "en": "Why: the seller can record a transaction quickly without learning an accounting system."
+              }
+            },
+            {
+              "title": {
+                "ru": "Mini App для просмотра",
+                "en": "A Mini App for browsing"
+              },
+              "text": {
+                "ru": "Записи можно будет посмотреть и поправить в интерфейсе внутри Telegram.",
+                "en": "Records will be viewable and editable in an interface inside Telegram."
+              },
+              "why": null
+            },
+            {
+              "title": {
+                "ru": "Покупатели без регистрации",
+                "en": "Customers without sign-up"
+              },
+              "text": {
+                "ru": "Система должна помогать различать записи, не заставляя регистрировать каждого покупателя.",
+                "en": "The system should help tell records apart without making the shop register every customer."
+              },
+              "why": {
+                "ru": "Почему: у покупателя может не быть уникального идентификатора, а имена у разных людей совпадают.",
+                "en": "Why: a customer may have no unique identifier, and different people share names."
+              }
+            },
+            {
+              "title": {
+                "ru": "Данные магазинов разделены",
+                "en": "Separate data per shop"
+              },
+              "text": {
+                "ru": "Каждая торговая точка должна видеть только свои записи.",
+                "en": "Each shop should see only its own records."
+              },
+              "why": null
+            }
+          ],
+          "paragraphs": [
+            {
+              "ru": "Продукт в разработке. Ниже — основной сценарий, на который он рассчитан.",
+              "en": "The product is in development. Below is the core flow it is built around."
+            }
+          ]
+        },
+        {
+          "id": "role",
+          "title": {
+            "ru": "Моя роль",
+            "en": "My role"
+          },
+          "paragraphs": [
+            {
+              "ru": "Прорабатываю идею, пользовательские сценарии, архитектурный подход и техническую реализацию. Особое внимание — простоте: продавец должен быстро зафиксировать операцию, не изучая сложную учётную систему.",
+              "en": "I'm working on the idea, user scenarios, architecture and implementation. The focus is simplicity: a seller should record a transaction quickly without learning a complex accounting system."
+            }
+          ]
+        },
+        {
+          "id": "tech",
+          "title": {
+            "ru": "Технологии",
+            "en": "Technology"
+          },
+          "tags": [
+            ".NET 10 Web API",
+            "Telegram Bot API",
+            "Telegram Mini App",
+            "React",
+            "TypeScript",
+            "Vite",
+            "Tailwind CSS",
+            "PostgreSQL",
+            "Whisper"
+          ],
+          "note": {
+            "ru": "Проект в разработке и в production пока не запущен.",
+            "en": "The project is in development and not running in production yet."
+          }
+        }
+      ]
+    },
+    {
+      "slug": "real-estate",
+      "name": "Real Estate",
+      "role": {
+        "ru": "концепция и архитектура",
+        "en": "concept and architecture"
+      },
+      "status": {
+        "ru": "в разработке",
+        "en": "in development"
+      },
+      "titleLead": {
+        "ru": "Real Estate:",
+        "en": "Real Estate:"
+      },
+      "titleResult": {
+        "ru": "рабочее место агентства недвижимости в Telegram",
+        "en": "a real estate agency's workspace inside Telegram"
+      },
+      "summary": {
+        "ru": "Объекты агентства разбросаны по Telegram-каналам, чатам, заметкам и таблицам. Объявления дублируются, информация устаревает, доступ сотрудников трудно контролировать, а клиенту неудобно искать.",
+        "en": "An agency's listings are scattered across Telegram channels, chats, notes and spreadsheets. Listings get duplicated, details go stale, staff access is hard to control and clients struggle to search."
+      },
+      "facts": [
+        {
+          "label": {
+            "ru": "тип",
+            "en": "type"
+          },
+          "value": {
+            "ru": "собственный SaaS-проект",
+            "en": "own SaaS project"
+          }
+        },
+        {
+          "label": {
+            "ru": "для кого",
+            "en": "for"
+          },
+          "value": {
+            "ru": "агентства недвижимости и частные риелторы",
+            "en": "real estate agencies and independent agents"
+          }
+        },
+        {
+          "label": {
+            "ru": "формат",
+            "en": "format"
+          },
+          "value": {
+            "ru": "Telegram-бот и Mini App",
+            "en": "Telegram bot and Mini App"
+          }
+        },
+        {
+          "label": {
+            "ru": "роль",
+            "en": "role"
+          },
+          "value": {
+            "ru": "концепция, сценарии, архитектура, SaaS-модель",
+            "en": "concept, scenarios, architecture, SaaS model"
+          }
+        },
+        {
+          "label": {
+            "ru": "статус",
+            "en": "status"
+          },
+          "value": {
+            "ru": "в разработке",
+            "en": "in development"
+          }
+        }
+      ],
+      "sections": [
+        {
+          "id": "problem",
+          "title": {
+            "ru": "Проблема",
+            "en": "Problem"
+          },
+          "paragraphs": [
+            {
+              "ru": "Информация об объектах хранится в Telegram-каналах, чатах, заметках и таблицах. Когда объектов и сотрудников становится больше, сложнее поддерживать порядок: объявления дублируются, информация устаревает, доступ сотрудников трудно контролировать, а клиенту неудобно искать объект среди множества сообщений.",
+              "en": "Property information lives in Telegram channels, chats, notes and spreadsheets. As listings and staff grow, order is harder to keep: listings get duplicated, details go stale, staff access is hard to control and clients have to dig through countless messages to find a property."
+            }
+          ]
+        },
+        {
+          "id": "approach",
+          "title": {
+            "ru": "Как это задумано",
+            "en": "How it's meant to work"
+          },
+          "paragraphs": [
+            {
+              "ru": "Telegram-first SaaS: рабочие инструменты агентства должны жить прямо в Telegram.",
+              "en": "A Telegram-first SaaS: the agency's working tools are meant to live right inside Telegram."
+            }
+          ],
+          "steps": [
+            {
+              "title": {
+                "ru": "Бот и Mini App",
+                "en": "Bot and Mini App"
+              },
+              "text": {
+                "ru": "Бот — для основных команд, Mini App — для клиентского, рабочего и административного интерфейсов.",
+                "en": "A bot for the main commands, a Mini App for the client, staff and admin interfaces."
+              },
+              "why": null
+            },
+            {
+              "title": {
+                "ru": "Отдельное пространство для агентства",
+                "en": "A separate space per agency"
+              },
+              "text": {
+                "ru": "Данные организаций должны быть изолированы друг от друга.",
+                "en": "Each organisation's data is to be isolated from the others."
+              },
+              "why": null
+            },
+            {
+              "title": {
+                "ru": "Роли и права",
+                "en": "Roles and permissions"
+              },
+              "text": {
+                "ru": "Руководитель сможет управлять доступом сотрудников.",
+                "en": "The manager will control what staff can access."
+              },
+              "why": null
+            },
+            {
+              "title": {
+                "ru": "Каталог объектов",
+                "en": "Property catalogue"
+              },
+              "text": {
+                "ru": "Клиент будет искать объект в каталоге, а не в ленте сообщений.",
+                "en": "Clients will search a catalogue instead of a message feed."
+              },
+              "why": null
+            }
+          ]
+        },
+        {
+          "id": "decisions",
+          "title": {
+            "ru": "Что прорабатывалось",
+            "en": "What was worked out"
+          },
+          "list": [
+            {
+              "ru": "сущность организации и разделение данных по агентствам;",
+              "en": "an organisation entity and data separated per agency;"
+            },
+            {
+              "ru": "роли SuperAdmin, Admin и сотрудников;",
+              "en": "SuperAdmin, Admin and staff roles;"
+            },
+            {
+              "ru": "регистрация агентства по приглашению или специальному токену;",
+              "en": "agency sign-up by invitation or a special token;"
+            },
+            {
+              "ru": "каталог объектов, интерфейс сотрудника и административная панель;",
+              "en": "a property catalogue, a staff interface and an admin panel;"
+            },
+            {
+              "ru": "пробный период и тарифные уровни;",
+              "en": "a trial period and pricing tiers;"
+            },
+            {
+              "ru": "исключение внутренних организаций из публичной статистики и каталога.",
+              "en": "keeping internal organisations out of public stats and the catalogue."
+            }
+          ],
+          "note": {
+            "ru": "Это перечень проектных решений, которые прорабатывались, а не подтверждение полной реализации.",
+            "en": "This is a list of design decisions that were worked out, not a claim that all of them are built."
+          }
+        },
+        {
+          "id": "role",
+          "title": {
+            "ru": "Моя роль",
+            "en": "My role"
+          },
+          "paragraphs": [
+            {
+              "ru": "Формирую концепцию, продумываю пользовательские сценарии, архитектурный подход и SaaS-модель. Важная часть работы — определить минимальный набор функций, который действительно нужен агентству на старте.",
+              "en": "I'm shaping the concept, user scenarios, architecture and SaaS model. A key part of the work is deciding the minimum set of features an agency actually needs at the start."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "slug": "alime-med",
+      "published": false,
+      "name": "Alime-med",
+      "role": {
+        "ru": "автор",
+        "en": "author"
+      },
+      "status": {
+        "ru": "уточняется",
+        "en": "to be confirmed"
+      },
+      "titleLead": {
+        "ru": "Alime-med:",
+        "en": "Alime-med:"
+      },
+      "titleResult": {
+        "ru": "заметки, материалы и фотографии в одном месте",
+        "en": "notes, materials and photos in one place"
+      },
+      "summary": {
+        "ru": "Персональный проект для хранения заметок, материалов и фотографий. Перед публикацией нужно уточнить фактический набор функций.",
+        "en": "A personal project for keeping notes, materials and photos. The actual feature set needs to be confirmed before publishing."
+      }
+    }
+  ]
+}
