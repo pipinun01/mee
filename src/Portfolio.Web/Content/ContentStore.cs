@@ -28,7 +28,7 @@ public sealed class ContentStore : IDisposable
     {
         _env = env;
         _log = log;
-        _path = Path.GetFullPath(Path.Combine(env.ContentRootPath, config["Content:Path"] ?? "content/content.json"));
+        _path = Path.GetFullPath(Path.Combine(env.ContentRootPath, config["Content:Path"] ?? "data/content.json"));
         _current = Load(_path);
         _files = new PhysicalFileProvider(Path.GetDirectoryName(_path)!);
         Watch();

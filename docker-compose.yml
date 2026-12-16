@@ -9,6 +9,6 @@ services:
       Site__BaseUrl: ""   # например https://sarvar.dev — для sitemap.xml и robots.txt
     volumes:
       # контент, портрет и резюме можно менять без пересборки образа
-      - ./src/Portfolio.Web/content:/app/content:ro
+      - ./src/Portfolio.Web/data:/app/data:ro
       - ./src/Portfolio.Web/wwwroot/img:/app/wwwroot/img:ro
       - ./src/Portfolio.Web/wwwroot/files:/app/wwwroot/files:ro

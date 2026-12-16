@@ -101,7 +101,7 @@ public sealed class PluralTests
     [Fact]
     public void Content_file_is_valid()
     {
-        var path = Path.Combine(AppContext.BaseDirectory, "content", "content.json");
+        var path = Path.Combine(AppContext.BaseDirectory, "data", "content.json");
         var c = ContentStore.Load(path);
         Assert.NotEmpty(c.Published);
     }
