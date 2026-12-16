@@ -49,12 +49,19 @@
     });
   }
 
-  /* Язык: тексты лежат в data-ru и data-en */
-  var lang='ru',langBtn=$('.lang');
+  /* Язык: тексты лежат в data-uz, data-ru и data-en */
+  var LANGS=['uz','ru','en'];
+  /* Подписи, которые создаёт сам скрипт */
+  var T={
+    uz:{close:'Yopish',dark:'Tungi mavzuni yoqish',light:'Kunduzgi mavzuni yoqish'},
+    ru:{close:'Закрыть',dark:'Включить тёмную тему',light:'Включить светлую тему'},
+    en:{close:'Close',dark:'Switch to dark theme',light:'Switch to light theme'}
+  };
+  var lang='ru';
   function setLang(next,animate){
     lang=next;root.lang=lang;save('pf-lang',lang);
-    $$('.lang [data-l]').forEach(function(s){s.classList.toggle('on',s.dataset.l===lang)});
-    if(langBtn)langBtn.setAttribute('aria-label',lang==='ru'?'Язык: русский. Переключить на английский':'Language: English. Switch to Russian');
+    $$('.lang [data-l]').forEach(function(b){var on=b.dataset.l===lang;b.classList.toggle('on',on);b.setAttribute('aria-pressed',on?'true':'false')});
+    syncTheme();
     function swap(){
       $$('[data-ru]').forEach(function(n){if(n.dataset[lang]!==undefined)n.textContent=n.dataset[lang]});
       dress();
@@ -66,8 +73,8 @@
     }
     if(animate&&!still.matches){root.classList.add('swapping');setTimeout(swap,260)}else swap();
   }
-  setLang(load('pf-lang')==='en'?'en':'ru',false);
-  if(langBtn)langBtn.addEventListener('click',function(){setLang(lang==='ru'?'en':'ru',true)});
+  setLang(LANGS.indexOf(load('pf-lang'))>=0?load('pf-lang'):'ru',false);
+  $$('.lang [data-l]').forEach(function(b){b.addEventListener('click',function(){if(b.dataset.l!==lang)setLang(b.dataset.l,true)})});
 
   /* Кадр может не прийти, если страница не на экране: тогда шаг делает таймер */
   function frame(f){
@@ -171,7 +178,7 @@
     var dark=theme()==='dark';
     if(!themeBtn)return;
     themeBtn.classList.toggle('is-dark',dark);
-    themeBtn.setAttribute('aria-label',dark?'Включить светлую тему':'Включить тёмную тему');
+    themeBtn.setAttribute('aria-label',dark?T[lang].light:T[lang].dark);
   }
   if(themeBtn)themeBtn.addEventListener('click',function(){
     function apply(){
@@ -225,7 +232,7 @@
       if(!window.HTMLDialogElement)return;
       var src=z.firstElementChild,dlg=el('dialog','light'),copy=src.cloneNode(true);
       var morph=d.startViewTransition&&!still.matches;
-      dlg.innerHTML='<form method="dialog"><button class="btn ghost">'+(lang==='ru'?'Закрыть':'Close')+'</button></form>';
+      dlg.innerHTML='<form method="dialog"><button class="btn ghost">'+T[lang].close+'</button></form>';
       dlg.appendChild(copy);
       dlg.addEventListener('close',function(){dlg.remove()});
       /* Одно имя на двоих: браузер сам растягивает схему от одного положения к другому */

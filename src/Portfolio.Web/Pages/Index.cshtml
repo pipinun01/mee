@@ -20,19 +20,19 @@
     <div class="btns fade" style="--i:1">
       @if (hasTelegram)
       {
-        <a class="btn primary" href="@c.Links.Telegram" target="_blank" rel="noopener" title="Telegram">@Icons.Telegram<span l="@(new L("Написать мне", "Message me"))"></span></a>
+        <a class="btn primary" href="@c.Links.Telegram" target="_blank" rel="noopener" title="Telegram">@Icons.Telegram<span l="@(new L("Написать мне", "Message me", "Menga yozing"))"></span></a>
       }
       else
       {
-        <a class="btn primary" href="#contacts">@Icons.Send<span l="@(new L("Связаться со мной", "Get in touch"))"></span></a>
+        <a class="btn primary" href="#contacts">@Icons.Send<span l="@(new L("Связаться со мной", "Get in touch", "Men bilan bogʻlaning"))"></span></a>
       }
       @if (Store.HasCv)
       {
-        <a class="btn ghost" href="/cv" download>@Icons.Download<span l="@(new L("Скачать резюме", "Download CV"))"></span></a>
+        <a class="btn ghost" href="/cv" download>@Icons.Download<span l="@(new L("Скачать резюме", "Download CV", "Rezyumeni yuklab olish"))"></span></a>
       }
       else
       {
-        <a class="btn ghost" href="#cases">@Icons.Arrow<span l="@(new L("Посмотреть проекты", "See the projects"))"></span></a>
+        <a class="btn ghost" href="#cases">@Icons.Arrow<span l="@(new L("Посмотреть проекты", "See the projects", "Loyihalarni koʻrish"))"></span></a>
       }
     </div>
     <div class="stats ruled">
@@ -65,7 +65,7 @@
       var featured = i == 0;
       <a class="card @(featured ? "" : "sm text") ruled" href="/projects/@p.Slug" data-reveal>
         <div class="card-meta fade" style="--i:0">
-          <span l="@(new L(p.Name.Ru + "  /  " + p.Role.Ru, p.Name.En + "  /  " + p.Role.En))"></span>
+          <span l="@(new L(p.Name.Ru + "  /  " + p.Role.Ru, p.Name.En + "  /  " + p.Role.En, p.Name.Uz + "  /  " + p.Role.Uz))"></span>
           <span class="tags"><span l="@p.Status"></span></span>
         </div>
         <div class="card-body">
@@ -82,12 +82,12 @@
               <h3 class="title" data-split style="--d:160ms"><span l="@p.TitleLead.Append(" ")"></span><span class="result" l="@p.TitleResult"></span></h3>
             }
             <p class="problem fade" style="--i:3" l="@p.Summary"></p>
-            <span class="more fade" style="--i:4"><b l="@(new L("Подробнее", "Read more"))"></b>@Icons.Arrow</span>
+            <span class="more fade" style="--i:4"><b l="@(new L("Подробнее", "Read more", "Batafsil"))"></b>@Icons.Arrow</span>
           </div>
           @if (featured)
           {
             <div class="chart card-facts">
-              <p class="mono fade" style="--i:1" l="@(new L("О проекте", "About the project"))"></p>
+              <p class="mono fade" style="--i:1" l="@(new L("О проекте", "About the project", "Loyiha haqida"))"></p>
               <dl>
                 @for (var f = 0; f < p.Facts.Count; f++)
                 {
@@ -113,7 +113,7 @@
       <li class="xp-row ruled" data-reveal>
         <span class="mono fade" style="--i:0" l="@j.Period"></span>
         <div class="fade" style="--i:1">
-          <h3 class="xp-role" l="@(new L(j.Role.Ru + ", " + j.Company, j.Role.En + ", " + j.Company))"></h3>
+          <h3 class="xp-role" l="@(new L(j.Role.Ru + ", " + j.Company, j.Role.En + ", " + j.Company, j.Role.Uz + ", " + j.Company))"></h3>
           @foreach (var para in j.Text)
           {
             <p l="@para"></p>

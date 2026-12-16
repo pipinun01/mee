@@ -20,6 +20,20 @@ public sealed class SiteTests(WebApplicationFactory<Program> factory) : IClassFi
         var html = await res.Content.ReadAsStringAsync();
         Assert.Contains("Sarvar", html);
         Assert.Contains("data-en=", html);
+        Assert.Contains("data-uz=", html);
+    }
+
+    // Узбекский — на латинице: в data-uz не должно быть кириллицы, и у каждого текста есть все три языка
+    [Theory]
+    [MemberData(nameof(Pages))]
+    public async Task Uzbek_is_latin_and_complete(string url)
+    {
+        var html = await _http.GetStringAsync(url);
+        var uz = System.Text.RegularExpressions.Regex.Matches(html, "data-uz=\"([^\"]*)\"").Select(m => m.Groups[1].Value).ToList();
+        Assert.NotEmpty(uz);
+        Assert.DoesNotContain(uz, v => System.Text.RegularExpressions.Regex.IsMatch(v, "[А-Яа-яЁё]"));
+        Assert.Equal(System.Text.RegularExpressions.Regex.Matches(html, "data-ru=").Count, uz.Count);
+        Assert.Contains("data-l=\"uz\"", html);
     }
 
     // Заглушки из макета и утверждения, которые контент-база запрещает публиковать без доказательств
@@ -47,7 +61,7 @@ public sealed class SiteTests(WebApplicationFactory<Program> factory) : IClassFi
     public async Task Home_shows_career_years_from_start_date()
     {
         var html = await _http.GetStringAsync("/");
-        var years = new Profile { Name = new("S", "S"), Role = new("", ""), Title = new("", ""), Description = new("", ""), CareerStart = new DateOnly(2022, 10, 1) }
+        var years = new Profile { Name = new("S", "S", "S"), Role = new("", "", ""), Title = new("", "", ""), Description = new("", "", ""), CareerStart = new DateOnly(2022, 10, 1) }
             .CareerYears(DateOnly.FromDateTime(DateTime.Now));
         Assert.Contains("data-count=\"" + years + "\"", html);
     }
@@ -80,7 +94,7 @@ public sealed class SiteTests(WebApplicationFactory<Program> factory) : IClassFi
 
 public sealed class PluralTests
 {
-    private static readonly Plural Years = new(["год", "года", "лет"], ["year", "years"]);
+    private static readonly Plural Years = new(["год", "года", "лет"], ["year", "years"], ["yil"]);
 
     [Theory]
     [InlineData(1, "год", "year")]
@@ -96,6 +110,14 @@ public sealed class PluralTests
         var l = Years.For(n);
         Assert.Equal(ru, l.Ru);
         Assert.Equal(en, l.En);
+        Assert.Equal("yil", l.Uz);
+    }
+
+    [Fact]
+    public void Text_without_uzbek_is_rejected()
+    {
+        Assert.Throws<JsonException>(() => JsonSerializer.Deserialize<L>("""{"ru": "Опыт", "en": "Experience"}"""));
+        Assert.Equal("Tajriba", JsonSerializer.Deserialize<L>("""{"uz": "Tajriba", "ru": "Опыт", "en": "Experience"}""")!.Uz);
     }
 
     [Fact]

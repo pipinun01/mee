@@ -51,10 +51,14 @@ svg{width:18px;height:18px;flex:none;fill:none;stroke:currentColor;stroke-width:
 .controls button{background:none;border:0;cursor:pointer;height:44px;min-width:44px;display:inline-flex;align-items:center;justify-content:center;gap:8px;border-radius:var(--vc-radius)}
 .controls button:hover{color:var(--vc-accent)}
 .controls button:active{transform:scale(.94)}
-.lang span{color:var(--vc-muted)}
-.lang span.on{color:var(--vc-ink);font-weight:600}
-.lang i{font-style:normal;color:var(--vc-faint)}
-.lang:hover span:not(.on){color:var(--vc-ink)}
+/* Языки — флаги-стикеры: белая обводка и мягкая тень, выбранный язык подчёркнут акцентом, как пункт меню */
+.lang{display:flex;align-items:center;gap:2px}
+.controls .lang button{min-width:34px;padding:0 5px;position:relative}
+.flag{width:24px;height:16px;border-radius:4px;stroke:none;stroke-linecap:butt;box-shadow:0 0 0 1.5px #fff,0 1px 3px 1.5px rgb(0 0 0 / .18);opacity:.6;filter:saturate(.8)}
+.lang button::after{content:"";position:absolute;left:9px;right:9px;bottom:6px;height:2px;border-radius:1px;background:var(--vc-accent);scale:0 1}
+.lang button:hover .flag,.lang button:focus-visible .flag{opacity:1;filter:none;rotate:-6deg;translate:0 -1px}
+.lang button.on .flag{opacity:1;filter:none}
+.lang button.on::after{scale:1 1}
 .theme,.menu-btn{position:relative}
 .theme svg,.menu-btn svg{position:absolute;inset:0;margin:auto}
 .theme .sun,.theme.is-dark .moon,.menu-btn .x,.menu-btn[aria-expanded="true"] .bars{opacity:0;rotate:-90deg;scale:.4}
@@ -469,3 +473,8 @@ svg.brand{fill:currentColor;stroke:none}
 .btn.icon svg{width:22px;height:22px}
 .btn.icon:hover svg{animation:none;translate:none}
 .contact-row .socials .btn{margin-bottom:0}
+
+@media (prefers-reduced-motion:no-preference){
+  .flag{transition:opacity .2s,filter .2s,rotate .35s var(--back),translate .35s var(--back)}
+  .lang button::after{transition:scale .3s var(--out)}
+}

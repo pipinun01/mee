@@ -5,13 +5,13 @@
     ViewData["Title"] = "Ошибка — " + Store.Current.Profile.Name.Ru;
 }
 <section class="lost wrap" data-enter aria-labelledby="lost-title">
-  <p class="mono fade" style="--i:0" l="@(new L("ошибка 500", "error 500"))"></p>
+  <p class="mono fade" style="--i:0" l="@(new L("ошибка 500", "error 500", "xato 500"))"></p>
   <h1 id="lost-title" data-split>
-    <span class="line"><span l="@(new L("Что-то ", "Something "))"></span></span>
-    <span class="line"><span l="@(new L("пошло не так", "went wrong"))"></span></span>
+    <span class="line"><span l="@(new L("Что-то ", "Something ", "Nimadir "))"></span></span>
+    <span class="line"><span l="@(new L("пошло не так", "went wrong", "notoʻgʻri ketdi"))"></span></span>
   </h1>
-  <p class="lead fade" style="--i:2" l="@(new L("Попробуйте обновить страницу через минуту.", "Try reloading the page in a minute."))"></p>
+  <p class="lead fade" style="--i:2" l="@(new L("Попробуйте обновить страницу через минуту.", "Try reloading the page in a minute.", "Bir daqiqadan soʻng sahifani yangilab koʻring."))"></p>
   <div class="btns fade" style="--i:3">
-    <a class="btn primary" href="/"><span l="@(new L("На главную", "Go to home page"))"></span>@Icons.Arrow</a>
+    <a class="btn primary" href="/"><span l="@(new L("На главную", "Go to home page", "Bosh sahifaga"))"></span>@Icons.Arrow</a>
   </div>
 </section>

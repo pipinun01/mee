@@ -67,6 +67,9 @@ public sealed class ContentStore : IDisposable
         foreach (var s in c.Home.Stats)
             if (s.Value is null && s.Auto is not ("careerYears" or "projects"))
                 throw new InvalidDataException("У цифры на первом экране нет value, а auto не careerYears/projects.");
+        foreach (var s in c.Home.Stats)
+            if (s.Label.Ru is not { Length: 3 } || s.Label.En is not { Length: 2 } || s.Label.Uz is not { Length: >= 1 })
+                throw new InvalidDataException("Подпись к цифре: нужно ru — 3 формы, en — 2, uz — 1.");
     }
 
     private void Watch()

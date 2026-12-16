@@ -3,8 +3,8 @@ using Microsoft.AspNetCore.Razor.TagHelpers;
 namespace Portfolio.Web.Content;
 
 /// <summary>
-/// &lt;span l="@text"&gt;&lt;/span&gt; → &lt;span data-ru="…" data-en="…"&gt;русский текст&lt;/span&gt;.
-/// Сервер отдаёт русский текст, site.js переключает язык по data-ru/data-en.
+/// &lt;span l="@text"&gt;&lt;/span&gt; → &lt;span data-uz="…" data-ru="…" data-en="…"&gt;русский текст&lt;/span&gt;.
+/// Сервер отдаёт русский текст, site.js переключает язык по data-uz/data-ru/data-en.
 /// </summary>
 [HtmlTargetElement(Attributes = "l")]
 public sealed class LocTagHelper : TagHelper
@@ -19,6 +19,7 @@ public sealed class LocTagHelper : TagHelper
             output.SuppressOutput();
             return;
         }
+        output.Attributes.SetAttribute("data-uz", Text.Uz);
         output.Attributes.SetAttribute("data-ru", Text.Ru);
         output.Attributes.SetAttribute("data-en", Text.En);
         output.Content.SetContent(Text.Ru);

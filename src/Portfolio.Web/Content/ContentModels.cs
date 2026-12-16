@@ -3,12 +3,17 @@ using System.Text.Json.Serialization;
 
 namespace Portfolio.Web.Content;
 
-/// <summary>Текст на двух языках. В JSON задаётся объектом {"ru": "...", "en": "..."} или одной строкой для обоих языков.</summary>
+/// <summary>
+/// Текст на трёх языках: узбекский (латиница), русский, английский.
+/// В JSON задаётся объектом {"uz": "...", "ru": "...", "en": "..."} или одной строкой, если текст одинаковый на всех языках.
+/// </summary>
 [JsonConverter(typeof(LConverter))]
-public sealed record L(string Ru, string En)
+public sealed record L(string Ru, string En, string Uz)
 {
-    public string For(string lang) => lang == "en" ? En : Ru;
-    public L Append(string tail) => new(Ru + tail, En + tail);
+    public static readonly string[] Langs = ["uz", "ru", "en"];
+
+    public string For(string lang) => lang switch { "en" => En, "uz" => Uz, _ => Ru };
+    public L Append(string tail) => new(Ru + tail, En + tail, Uz + tail);
 }
 
 public sealed class LConverter : JsonConverter<L>
@@ -18,34 +23,41 @@ public sealed class LConverter : JsonConverter<L>
         if (reader.TokenType == JsonTokenType.String)
         {
             var s = reader.GetString() ?? "";
-            return new L(s, s);
+            return new L(s, s, s);
         }
         if (reader.TokenType != JsonTokenType.StartObject)
-            throw new JsonException("Ожидалась строка или объект {ru, en}.");
-        string? ru = null, en = null;
+            throw new JsonException("Ожидалась строка или объект {uz, ru, en}.");
+        string? ru = null, en = null, uz = null;
         while (reader.Read() && reader.TokenType != JsonTokenType.EndObject)
         {
             var name = reader.GetString();
             reader.Read();
             if (string.Equals(name, "ru", StringComparison.OrdinalIgnoreCase)) ru = reader.GetString();
             else if (string.Equals(name, "en", StringComparison.OrdinalIgnoreCase)) en = reader.GetString();
+            else if (string.Equals(name, "uz", StringComparison.OrdinalIgnoreCase)) uz = reader.GetString();
             else reader.Skip();
         }
-        if (ru is null) throw new JsonException("У текста нет русского варианта (ru).");
-        return new L(ru, en ?? ru);
+        // Пропуск языка — ошибка: иначе на сайте молча появится русский текст посреди узбекского или английского
+        if (ru is null || en is null || uz is null)
+            throw new JsonException($"У текста нет перевода ({(uz is null ? "uz " : "")}{(ru is null ? "ru " : "")}{(en is null ? "en" : "")}): «{ru ?? en ?? uz}».");
+        return new L(ru, en, uz);
     }
 
     public override void Write(Utf8JsonWriter writer, L value, JsonSerializerOptions options)
     {
         writer.WriteStartObject();
+        writer.WriteString("uz", value.Uz);
         writer.WriteString("ru", value.Ru);
         writer.WriteString("en", value.En);
         writer.WriteEndObject();
     }
 }
 
-/// <summary>Подпись к числу с правильной формой слова: ru — [1, 2–4, 5+], en — [1, много].</summary>
-public sealed record Plural(string[] Ru, string[] En)
+/// <summary>
+/// Подпись к числу с правильной формой слова: ru — [1, 2–4, 5+], en — [1, много].
+/// В узбекском после числа слово не меняется, поэтому uz — одна форма.
+/// </summary>
+public sealed record Plural(string[] Ru, string[] En, string[] Uz)
 {
     public L For(int n)
     {
@@ -53,7 +65,7 @@ public sealed record Plural(string[] Ru, string[] En)
         var ru = (a % 10 == 1 && a % 100 != 11) ? Ru[0]
                : (a % 10 is >= 2 and <= 4 && a % 100 is < 12 or > 14) ? Ru[1]
                : Ru[2];
-        return new L(ru, a == 1 ? En[0] : En[1]);
+        return new L(ru, a == 1 ? En[0] : En[1], Uz[0]);
     }
 }
 

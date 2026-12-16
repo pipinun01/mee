@@ -28,7 +28,7 @@
     }
     @if (!string.IsNullOrWhiteSpace(links.Email))
     {
-      <button class="copy tlink" type="button" data-copy="@links.Email">@links.Email<output aria-live="polite" l="@(new L("Скопировано", "Copied"))"></output></button>
+      <button class="copy tlink" type="button" data-copy="@links.Email">@links.Email<output aria-live="polite" l="@(new L("Скопировано", "Copied", "Nusxa olindi"))"></output></button>
     }
     @if (!string.IsNullOrWhiteSpace(links.LinkedIn))
     {
@@ -36,7 +36,7 @@
     }
     @if (Store.HasCv)
     {
-      <a class="tlink" href="/cv" download l="@(new L("Резюме PDF", "CV, PDF"))"></a>
+      <a class="tlink" href="/cv" download l="@(new L("Резюме PDF", "CV, PDF", "Rezyume, PDF"))"></a>
     }
     @foreach (var x in links.Extra)
     {

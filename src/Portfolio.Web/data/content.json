@@ -2,20 +2,24 @@
   "profile": {
     "name": "Sarvar",
     "role": {
+      "uz": "C# / .NET backend-dasturchi · Oʻzbekiston",
       "ru": "C# / .NET backend-разработчик · Узбекистан",
       "en": "C# / .NET backend developer · Uzbekistan"
     },
     "title": {
+      "uz": "Sarvar — C#/.NET backend-dasturchi",
       "ru": "Sarvar — C#/.NET backend-разработчик",
       "en": "Sarvar — C#/.NET backend developer"
     },
     "description": {
+      "uz": "Oʻzbekistonlik C#/.NET dasturchi. Backend tizimlar, API, maʼlumotlar bazalari va integratsiyalar bilan ishlayman. Korporativ dasturiy taʼminotni tijorat loyihalarida ishlab chiqish tajribasiga egaman va oʻz raqamli mahsulotlarimni yarataman.",
       "ru": "C#/.NET-разработчик из Узбекистана. Работаю с backend-системами, API, базами данных и интеграциями. Имею опыт коммерческой разработки корпоративного ПО и создаю собственные цифровые продукты.",
       "en": "C#/.NET developer from Uzbekistan. I work on backend systems, APIs, databases and integrations, with commercial experience in enterprise software, and I build my own digital products."
     },
     "careerStart": "2022-10-01",
     "photo": "img/portrait.jpg",
     "photoAlt": {
+      "uz": "Sarvar portreti",
       "ru": "Портрет Sarvar",
       "en": "Portrait of Sarvar"
     }
@@ -29,6 +33,7 @@
     "extra": [
       {
         "label": {
+          "uz": "Tikuv sayti",
           "ru": "Сайт Tikuv",
           "en": "Tikuv website"
         },
@@ -40,14 +45,17 @@
   "home": {
     "heroLines": [
       {
+        "uz": "Gʻoyalarni ishlaydigan",
         "ru": "Превращаю идеи",
         "en": "I turn ideas"
       },
       {
+        "uz": "raqamli yechimlarga",
         "ru": "в работающие цифровые",
         "en": "into working digital"
       },
       {
+        "uz": "aylantiraman",
         "ru": "решения",
         "en": "solutions"
       }
@@ -56,6 +64,9 @@
       {
         "auto": "careerYears",
         "label": {
+          "uz": [
+            "yil tijorat loyihalarida"
+          ],
           "ru": [
             "год в коммерческой разработке",
             "года в коммерческой разработке",
@@ -70,6 +81,9 @@
       {
         "value": 3,
         "label": {
+          "uz": [
+            "kompaniya"
+          ],
           "ru": [
             "компания",
             "компании",
@@ -84,6 +98,9 @@
       {
         "auto": "projects",
         "label": {
+          "uz": [
+            "shaxsiy loyiha"
+          ],
           "ru": [
             "свой проект",
             "своих проекта",
@@ -98,100 +115,120 @@
     ],
     "projects": {
       "title": {
+        "uz": "Loyihalar",
         "ru": "Проекты",
         "en": "Projects"
       },
       "note": {
+        "uz": "Oʻz loyihalarim: muammo → yondashuv → holat",
         "ru": "Свои проекты: проблема → подход → статус",
         "en": "My own projects: problem → approach → status"
       }
     },
     "experience": {
       "title": {
+        "uz": "Tajriba",
         "ru": "Опыт",
         "en": "Experience"
       },
       "note": {
+        "uz": "Yangisidan eskisiga",
         "ru": "От нового к старому",
         "en": "Newest first"
       }
     },
     "about": {
       "title": {
+        "uz": "Men haqimda",
         "ru": "Обо мне",
         "en": "About"
       },
       "note": {
+        "uz": "Qanday ishlayman",
         "ru": "Как я работаю",
         "en": "How I work"
       }
     },
     "aboutBody": {
       "lead": {
+        "uz": "Jarayonlar qanday tuzilganini tushunish, takrorlanuvchi muammolarni topish va ularni tushunarli dasturiy yechimlarga aylantirish menga yoqadi.",
         "ru": "Мне нравится разбираться в том, как устроены процессы, находить повторяющиеся проблемы и превращать их в понятные программные решения.",
         "en": "I like figuring out how processes work, spotting the problems that keep coming back and turning them into clear software."
       },
       "paragraphs": [
         {
+          "uz": "Men oʻzbekistonlik C#/.NET dasturchiman. 2022-yil oktabridan buyon tijorat loyihalarida ishlayman: avval elektron hujjat aylanishi va elektron hisob-fakturalar, hozir esa avtoturargoh infratuzilmasi yechimlarining backend komponentlari.",
           "ru": "Я C#/.NET-разработчик из Узбекистана. Коммерческой разработкой занимаюсь с октября 2022 года: сначала электронный документооборот и электронные счета-фактуры, теперь backend-компоненты решений для парковочной инфраструктуры.",
           "en": "I'm a C#/.NET developer from Uzbekistan. I've worked in commercial development since October 2022: first electronic document management and e-invoicing, now backend components for parking infrastructure."
         },
         {
+          "uz": "Backendni tanladim, chunki ilovalarning ichki mantigʻi menga qiziq: maʼlumotlar, qoidalar, servislarning oʻzaro ishlashi va alohida komponentlar qanday qilib yagona tizimga birlashishi.",
           "ru": "Я выбрал backend, потому что мне интересна внутренняя логика приложений: данные, правила, взаимодействие сервисов и то, как отдельные компоненты складываются в единую систему.",
           "en": "I chose backend because I'm interested in what happens inside an application: data, rules, how services talk to each other and how separate parts add up to one system."
         },
         {
+          "uz": "Shu bilan birga oʻz mahsulotlarimni yarataman. Bu dasturiy taʼminotga bir necha tomondan qarashga yordam beradi: dasturchi, foydalanuvchi va mahsulot rivoji uchun masʼul inson sifatida.",
           "ru": "Параллельно создаю собственные продукты. Это помогает смотреть на программное обеспечение с нескольких сторон: как разработчик, как пользователь и как человек, который отвечает за развитие продукта.",
           "en": "Alongside my job I build my own products. It lets me look at software from several sides: as a developer, as a user and as the person responsible for where the product goes next."
         },
         {
+          "uz": "Men shunchaki tayyor tavsif boʻyicha kod yozishni emas, balki mahsulot nima uchun yaratilayotganini, kimga kerakligini va uni qanday qilib foydali qilishni tushunishni xohlayman.",
           "ru": "Я хочу не просто писать код по готовому описанию, а понимать, зачем создаётся продукт, кому он нужен и как сделать его полезным.",
           "en": "I don't want to just write code to a spec. I want to understand why a product exists, who needs it and how to make it useful."
         }
       ],
       "doesTitle": {
+        "uz": "Nima bilan shugʻullanaman",
         "ru": "Чем занимаюсь",
         "en": "What I do"
       },
       "does": [
         {
           "title": {
+            "uz": "Backend dasturlash",
             "ru": "Backend-разработка",
             "en": "Backend development"
           },
           "text": {
+            "uz": "Ilovalarning server mantigʻi, API va raqamli mahsulotlar ishlashini taʼminlaydigan komponentlar.",
             "ru": "Серверная логика приложений, API и компоненты, на которых работают цифровые продукты.",
             "en": "Server-side application logic, APIs and the components digital products run on."
           }
         },
         {
           "title": {
+            "uz": "Integratsiyalar va maʼlumotlar",
             "ru": "Интеграции и данные",
             "en": "Integrations and data"
           },
           "text": {
+            "uz": "Maʼlumotlar bazalari, tashqi servislar va tizim komponentlari oʻrtasidagi oʻzaro aloqa.",
             "ru": "Базы данных, внешние сервисы и взаимодействие между компонентами системы.",
             "en": "Databases, external services and the way parts of a system talk to each other."
           }
         },
         {
           "title": {
+            "uz": "Oʻz mahsulotlarim",
             "ru": "Собственные продукты",
             "en": "My own products"
           },
           "text": {
+            "uz": "SaaS gʻoyalarini rivojlantiraman va texnologiyalar real biznes jarayonlarini qanday soddalashtirishi mumkinligini oʻrganaman.",
             "ru": "Развиваю SaaS-идеи и изучаю, как технологии могут упрощать реальные бизнес-процессы.",
             "en": "I develop SaaS ideas and look at how technology can simplify real business processes."
           }
         }
       ],
       "stackTitle": {
+        "uz": "Nimalar bilan ishlayman",
         "ru": "Чем работаю",
         "en": "What I work with"
       },
       "stack": [
         {
           "label": {
+            "uz": "Asosiy stek",
             "ru": "Основной стек",
             "en": "Main stack"
           },
@@ -199,6 +236,7 @@
         },
         {
           "label": {
+            "uz": "Tijorat loyihalarida",
             "ru": "В коммерческих проектах",
             "en": "In commercial projects"
           },
@@ -206,6 +244,7 @@
         },
         {
           "label": {
+            "uz": "Oʻz loyihalarimda",
             "ru": "В своих проектах",
             "en": "In my own projects"
           },
@@ -216,15 +255,18 @@
     "contacts": {
       "titleLines": [
         {
+          "uz": "Keling,",
           "ru": "Давайте",
           "en": "Let's"
         },
         {
+          "uz": "gaplashaylik",
           "ru": "поговорим",
           "en": "talk"
         }
       ],
       "lead": {
+        "uz": "Agar sizga backend tizim, API, integratsiyalar yoki korporativ ilova uchun C#/.NET dasturchi kerak boʻlsa — vazifani muhokama qilishdan mamnun boʻlaman. Ish jarayonlarini avtomatlashtirish boʻyicha biznes egalari bilan suhbatga ham ochiqman.",
         "ru": "Если вам нужен C#/.NET-разработчик для backend-системы, API, интеграций или корпоративного приложения — буду рад обсудить задачу. Открыт и к разговору с владельцами бизнеса об автоматизации рабочих процессов.",
         "en": "If you need a C#/.NET developer for a backend system, APIs, integrations or an enterprise application, I'd be glad to discuss the task. I'm also happy to talk with business owners about automating their workflows."
       }
@@ -233,6 +275,7 @@
   "jobs": [
     {
       "period": {
+        "uz": "2026-yil iyundan",
         "ru": "с июня 2026",
         "en": "June 2026 — now"
       },
@@ -240,6 +283,7 @@
       "role": "C# / .NET Developer",
       "text": [
         {
+          "uz": "Avtoturargoh jarayonlarini avtomatlashtirishga moʻljallangan korporativ tizimning backend qismini ishlab chiqishda ishtirok etaman. Soha — uskunalardan keladigan hodisalarni qayta ishlash, avtomobil raqamlarini aniqlash va kirishni nazorat qilish.",
           "ru": "Участвую в backend-разработке корпоративной системы автоматизации парковочных процессов. Предметная область — обработка событий от оборудования, распознавание номерных знаков и контроль доступа.",
           "en": "I work on the backend of an enterprise system that automates parking. The domain covers events from hardware, licence plate recognition and access control."
         }
@@ -254,6 +298,7 @@
     },
     {
       "period": {
+        "uz": "2026-yil fevral — may",
         "ru": "февраль — май 2026",
         "en": "February — May 2026"
       },
@@ -261,6 +306,7 @@
       "role": "C# / .NET Developer",
       "text": [
         {
+          "uz": "Tijorat dasturiy loyihasi vazifalarida C# va .NET boʻyicha backend dasturlashning amaliy koʻnikmalarini rivojlantirdim va jamoada ishlash tajribamni kengaytirdim.",
           "ru": "Развивал практические навыки backend-разработки на C# и .NET в задачах коммерческого программного проекта и расширил опыт командной разработки.",
           "en": "Built on my backend skills in C# and .NET on a commercial software project and gained more experience working in a team."
         }
@@ -272,6 +318,7 @@
     },
     {
       "period": {
+        "uz": "2022-yil oktabr — 2026-yil fevral",
         "ru": "октябрь 2022 — февраль 2026",
         "en": "October 2022 — February 2026"
       },
@@ -279,18 +326,22 @@
       "role": "C# / .NET Developer",
       "text": [
         {
+          "uz": "Elektron hujjat aylanishi va elektron hisob-fakturalar boʻyicha yuqori yuklamali korporativ tizim ustida ishladim.",
           "ru": "Работал над высоконагруженной корпоративной системой электронного документооборота и электронных счетов-фактур.",
           "en": "Worked on a high-load enterprise system for electronic document management and e-invoicing."
         },
         {
+          "uz": "Ishimning asosiy yoʻnalishi — backend dasturlash va tizim unumdorligini oshirish. Men nafaqat funksionallikni amalga oshirdim, balki operatsiyalarni qayta ishlash tezligini, ilovaning tezkor javob berishini va yuklama ostida barqaror ishlashini yaxshilash bilan ham shugʻullandim. Shuningdek, Soliq va E-Imzo tashqi servislari bilan integratsiyalar ustida ishladim.",
           "ru": "Основное направление моей работы — backend-разработка и повышение производительности системы. Я занимался не только реализацией функциональности, но и улучшением скорости обработки операций, отзывчивости приложения и стабильности работы под нагрузкой. Также занимался интеграциями с внешними сервисами Soliq и E-Imzo.",
           "en": "My main focus was backend development and system performance. Beyond building features, I worked on faster processing of operations, application responsiveness and stability under load. I also worked on integrations with the external Soliq and E-Imzo services."
         },
         {
+          "uz": "Ish jarayonida tor joylarni bartaraf etish, server mantigʻini va maʼlumotlar bazalari bilan ishlashni optimallashtirishga eʼtibor qaratdim. Maqsad tizimni unumdorroq qilish edi: operatsiyalar tezroq bajarilsin, ilova tezkor javob bersin va ish jarayonlarida qotib qolmasin.",
           "ru": "В процессе работы уделял внимание устранению узких мест, оптимизации серверной логики и взаимодействия с базами данных. Целью было сделать систему более производительной, чтобы операции выполнялись быстрее, приложение оставалось отзывчивым и не зависало при выполнении рабочих сценариев.",
           "en": "I focused on removing bottlenecks and optimizing server-side logic and database access. The goal was a faster system: operations completing sooner, and the application staying responsive without freezing during everyday work."
         },
         {
+          "uz": "Asosiy natija: oʻtkazilgan optimallashtirishlar tufayli tizim unumdorligi va tezkorligi sezilarli darajada yaxshilandi.",
           "ru": "Ключевой результат: существенное улучшение производительности и отзывчивости системы благодаря проведённым оптимизациям.",
           "en": "Key result: a significant improvement in system performance and responsiveness thanks to these optimizations."
         }
@@ -311,72 +362,87 @@
       "slug": "tikuv",
       "name": "Tikuv",
       "role": {
+        "uz": "yaratuvchi va dasturchi",
         "ru": "создатель и разработчик",
         "en": "creator and developer"
       },
       "status": {
+        "uz": "sayt va demo",
         "ru": "сайт и демо",
         "en": "website and demo"
       },
       "titleLead": {
+        "uz": "Tikuv:",
         "ru": "Tikuv:",
         "en": "Tikuv:"
       },
       "titleResult": {
+        "uz": "tikuv sexi ishi raqamli koʻrinishda",
         "ru": "работа швейного цеха в цифровом виде",
         "en": "a sewing workshop's work, made digital"
       },
       "summary": {
+        "uz": "Kichik ustaxonalarda buyurtmalar, operatsiyalar va bajarilgan ishlar haqidagi maʼlumotlar qogʻozdagi yozuvlar, xabarlar va ogʻzaki kelishuvlarda saqlanadi. Odamlar va operatsiyalar qancha koʻp boʻlsa, rahbarga umumiy manzarani koʻrish shuncha qiyinlashadi.",
         "ru": "В небольших мастерских сведения о заказах, операциях и выполненной работе живут в бумажных записях, сообщениях и устных договорённостях. Чем больше людей и операций, тем труднее руководителю видеть общую картину.",
         "en": "In small workshops, information about orders, operations and finished work lives in paper notes, messages and verbal agreements. The more people and operations there are, the harder it is for a manager to see the whole picture."
       },
       "facts": [
         {
           "label": {
+            "uz": "turi",
             "ru": "тип",
             "en": "type"
           },
           "value": {
+            "uz": "oʻz mahsulotim",
             "ru": "собственный продукт",
             "en": "own product"
           }
         },
         {
           "label": {
+            "uz": "kim uchun",
             "ru": "для кого",
             "en": "for"
           },
           "value": {
+            "uz": "Oʻzbekistondagi tikuv ustaxonalari va ishlab chiqarish korxonalari",
             "ru": "швейные мастерские и производства в Узбекистане",
             "en": "sewing workshops and factories in Uzbekistan"
           }
         },
         {
           "label": {
+            "uz": "asosiy gʻoya",
             "ru": "ключевая идея",
             "en": "key idea"
           },
           "value": {
+            "uz": "QR-kodlar sex va tizimni bogʻlaydi",
             "ru": "QR-коды связывают цех и систему",
             "en": "QR codes link the shop floor to the system"
           }
         },
         {
           "label": {
+            "uz": "rol",
             "ru": "роль",
             "en": "role"
           },
           "value": {
+            "uz": "gʻoya, dasturlash, namoyishlar",
             "ru": "идея, разработка, демонстрации",
             "en": "idea, development, demos"
           }
         },
         {
           "label": {
+            "uz": "holat",
             "ru": "статус",
             "en": "status"
           },
           "value": {
+            "uz": "ochiq sayt va demo-versiya",
             "ru": "публичный сайт и демо-версия",
             "en": "public website and demo"
           }
@@ -385,6 +451,7 @@
       "links": [
         {
           "label": {
+            "uz": "Mahsulot sayti",
             "ru": "Сайт продукта",
             "en": "Product website"
           },
@@ -392,6 +459,7 @@
         },
         {
           "label": {
+            "uz": "Demo",
             "ru": "Демо",
             "en": "Demo"
           },
@@ -402,33 +470,40 @@
         {
           "id": "problem",
           "title": {
+            "uz": "Muammo",
             "ru": "Проблема",
             "en": "Problem"
           },
           "paragraphs": [
             {
+              "uz": "Kichik ishlab chiqarish korxonalarida buyurtmalar, operatsiyalar va bajarilgan ishlar haqidagi maʼlumotlar qogʻozdagi yozuvlar, xabarlar va ogʻzaki kelishuvlarda saqlanadi. Xodimlar va operatsiyalar koʻpaygan sari rahbarga sodir boʻlayotgan ishlarning yagona manzarasini saqlab turish tobora qiyinlashadi.",
               "ru": "В небольших производствах сведения о заказах, операциях и выполненной работе хранятся в бумажных записях, сообщениях и устных договорённостях. Когда сотрудников и операций становится больше, руководителю всё сложнее поддерживать единую картину происходящего.",
               "en": "In small workshops, information about orders, operations and finished work is kept in paper notes, messages and verbal agreements. As the number of people and operations grows, it gets harder for a manager to keep one clear picture of what is going on."
             },
             {
+              "uz": "Hisob tarqoq yuritilganda quyidagilarni tez tushunish qiyinlashadi:",
               "ru": "При разрозненном учёте сложнее быстро понять:",
               "en": "With scattered records it is hard to answer quickly:"
             }
           ],
           "list": [
             {
+              "uz": "muayyan ish kimga topshirilgani;",
               "ru": "кому передана конкретная работа;",
               "en": "who a particular piece of work was handed to;"
             },
             {
+              "uz": "partiya qaysi bosqichda ekani;",
               "ru": "на каком этапе находится партия;",
               "en": "what stage a batch is at;"
             },
             {
+              "uz": "qaysi operatsiyalar bajarilgani va nimalar hali oldinda ekani;",
               "ru": "какие операции уже выполнены и что ещё предстоит;",
               "en": "which operations are done and what is still left;"
             },
             {
+              "uz": "bajarilgan ishni hisob bilan qanday bogʻlash.",
               "ru": "как связать выполненную работу с учётом.",
               "en": "how to tie finished work to the records."
             }
@@ -437,11 +512,13 @@
         {
           "id": "approach",
           "title": {
+            "uz": "Yondashuv",
             "ru": "Подход",
             "en": "Approach"
           },
           "paragraphs": [
             {
+              "uz": "Tikuv bunday jarayonlarni raqamli tashkil etish vositasi sifatida rivojlanmoqda. Ish jarayonining elementlaridan biri — QR-kodlar: ular ishlab chiqarishdagi jismoniy ish va tizimdagi maʼlumot oʻrtasida bogʻlovchi nuqta vazifasini bajaradi. Xodim tegishli yozuv yoki amalga oʻtish uchun QR-koddan foydalanadi.",
               "ru": "Tikuv развивается как инструмент цифровой организации таких процессов. Один из элементов рабочего процесса — QR-коды: они служат точкой связи между физической работой на производстве и информацией в системе. Сотрудник использует QR-код, чтобы перейти к соответствующей записи или действию.",
               "en": "Tikuv is growing into a tool for organising these processes digitally. One part of the workflow is QR codes: they link the physical work on the shop floor to the information in the system. An employee uses a QR code to get to the right record or action."
             }
@@ -450,36 +527,43 @@
             "nodes": [
               {
                 "title": {
+                  "uz": "Sex",
                   "ru": "Цех",
                   "en": "Shop floor"
                 },
                 "text": {
+                  "uz": "ish jismonan bajariladi",
                   "ru": "работа идёт физически",
                   "en": "the work happens physically"
                 }
               },
               {
                 "title": {
+                  "uz": "QR-kod",
                   "ru": "QR-код",
                   "en": "QR code"
                 },
                 "text": {
+                  "uz": "xodim kodni skanerlaydi",
                   "ru": "сотрудник сканирует код",
                   "en": "an employee scans the code"
                 }
               },
               {
                 "title": {
+                  "uz": "Tizim",
                   "ru": "Система",
                   "en": "System"
                 },
                 "text": {
+                  "uz": "kerakli yozuv yoki amal",
                   "ru": "нужная запись или действие",
                   "en": "the right record or action"
                 }
               }
             ],
             "caption": {
+              "uz": "Sxema: QR-kod sexdagi ishni tizimdagi yozuv bilan bogʻlaydi. Toʻliq ekranda ochish uchun bosing.",
               "ru": "Схема: QR-код связывает работу в цехе с записью в системе. Нажмите, чтобы открыть на весь экран.",
               "en": "Diagram: a QR code links work on the floor to a record in the system. Click to open full screen."
             }
@@ -488,15 +572,18 @@
         {
           "id": "role",
           "title": {
+            "uz": "Mening rolim",
             "ru": "Моя роль",
             "en": "My role"
           },
           "paragraphs": [
             {
+              "uz": "Men Tikuv loyihasining yaratuvchisi va dasturchisiman. Ish gʻoyani rivojlantirish, foydalanuvchi ssenariylarini ishlab chiqish, dasturiy qismni yaratish, demo-versiyani tayyorlash, tikuvchilik sohasi vakillari bilan muloqot qilish va fikr-mulohazalarni yigʻishni oʻz ichiga oladi.",
               "ru": "Я создатель и разработчик Tikuv. Работа включает развитие идеи, проработку пользовательских сценариев, разработку программной части, подготовку демонстрационной версии, общение с представителями швейной отрасли и сбор обратной связи.",
               "en": "I'm the creator and developer of Tikuv. The work covers shaping the idea, designing user scenarios, building the software, preparing the demo, talking to people in the sewing industry and collecting feedback."
             },
             {
+              "uz": "Faqat kod yozish emas, balki real jarayonni ham tushunish kerak boʻladi: ustaxona qanday tashkil etilgan, ishni kim topshiradi, xodimlar qanday hamkorlik qiladi va rahbarga qanday maʼlumot kerak.",
               "ru": "Приходится не только писать код, но и разбираться в реальном процессе: как устроена мастерская, кто передаёт работу, как взаимодействуют сотрудники и какая информация нужна руководителю.",
               "en": "It's not only writing code. I also have to understand the real process: how a workshop is organised, who hands over work, how people interact and what information the manager needs."
             }
@@ -505,11 +592,13 @@
         {
           "id": "market",
           "title": {
+            "uz": "Bozor bilan ishlash",
             "ru": "Работа с рынком",
             "en": "Working with the market"
           },
           "paragraphs": [
             {
+              "uz": "Mahsulotni potensial foydalanuvchilarga koʻrsatdim va ular bilan tikuv ustaxonalari ishining oʻziga xos jihatlarini muhokama qildim. Shuningdek, tikuvchilik sohasi bilan bogʻliq tashkilotlar bilan hamkorlik imkoniyatlarini oʻrgandim.",
               "ru": "Я показывал продукт потенциальным пользователям и обсуждал с ними особенности работы швейных мастерских. Также изучал возможности партнёрства с организациями, связанными со швейной отраслью.",
               "en": "I've shown the product to potential users and discussed how their sewing workshops operate. I've also explored partnerships with organisations connected to the sewing industry."
             }
@@ -518,11 +607,13 @@
         {
           "id": "status",
           "title": {
+            "uz": "Holat",
             "ru": "Статус",
             "en": "Status"
           },
           "paragraphs": [
             {
+              "uz": "Mahsulotning ochiq sayti va demo muhiti bor.",
               "ru": "У продукта есть публичный сайт и демонстрационная среда.",
               "en": "The product has a public website and a demo environment."
             }
@@ -534,72 +625,87 @@
       "slug": "debits",
       "name": "Debits",
       "role": {
+        "uz": "gʻoya va dasturlash",
         "ru": "идея и разработка",
         "en": "idea and development"
       },
       "status": {
+        "uz": "ishlab chiqilmoqda",
         "ru": "в разработке",
         "en": "in development"
       },
       "titleLead": {
+        "uz": "Debits:",
         "ru": "Debits:",
         "en": "Debits:"
       },
       "titleResult": {
+        "uz": "kichik doʻkonlar uchun raqamli qarz daftari",
         "ru": "цифровая книга долгов для небольших магазинов",
         "en": "a digital debt book for small shops"
       },
       "summary": {
+        "uz": "Kichik doʻkonlarda xaridorlarning qarzlari daftar, bloknot yoki yozishmalarga yoziladi. Yozuvlarni qidirish qiyin, oʻxshash ismlarni adashtirish oson, bir nechta sotuvchi esa turli roʻyxatlar yuritishi mumkin.",
         "ru": "В небольших магазинах долги покупателей записывают в тетрадь, блокнот или переписку. Записи трудно искать, похожие имена легко перепутать, а несколько продавцов могут вести разные списки.",
         "en": "Small shops record customer debts in notebooks or chat messages. The records are hard to search, similar names get mixed up and several sellers may keep separate lists."
       },
       "facts": [
         {
           "label": {
+            "uz": "turi",
             "ru": "тип",
             "en": "type"
           },
           "value": {
+            "uz": "oʻz mahsulot gʻoyam",
             "ru": "собственная продуктовая идея",
             "en": "own product idea"
           }
         },
         {
           "label": {
+            "uz": "kim uchun",
             "ru": "для кого",
             "en": "for"
           },
           "value": {
+            "uz": "kichik doʻkonlar va savdo nuqtalari",
             "ru": "небольшие магазины и торговые точки",
             "en": "small shops and stalls"
           }
         },
         {
           "label": {
+            "uz": "format",
             "ru": "формат",
             "en": "format"
           },
           "value": {
+            "uz": "Telegram-bot va Mini App",
             "ru": "Telegram-бот и Mini App",
             "en": "Telegram bot and Mini App"
           }
         },
         {
           "label": {
+            "uz": "rol",
             "ru": "роль",
             "en": "role"
           },
           "value": {
+            "uz": "gʻoya, ssenariylar, arxitektura, dasturlash",
             "ru": "идея, сценарии, архитектура, разработка",
             "en": "idea, scenarios, architecture, development"
           }
         },
         {
           "label": {
+            "uz": "holat",
             "ru": "статус",
             "en": "status"
           },
           "value": {
+            "uz": "ishlab chiqilmoqda",
             "ru": "в разработке",
             "en": "in development"
           }
@@ -609,15 +715,18 @@
         {
           "id": "problem",
           "title": {
+            "uz": "Muammo",
             "ru": "Проблема",
             "en": "Problem"
           },
           "paragraphs": [
             {
+              "uz": "Kichik savdo nuqtalarida qarzlar daftar, bloknot yoki yozishmalarga yoziladi. Vaqt oʻtishi bilan yozuvlarni qidirish qiyinlashadi, oʻxshash ismlarni adashtirish mumkin, tarix toʻliq boʻlmasligi mumkin, bir nechta xodim esa turli roʻyxatlar yuritishi mumkin.",
               "ru": "В небольших торговых точках долги записывают в тетрадь, блокнот или переписку. Со временем записи трудно искать, похожие имена можно перепутать, история бывает неполной, а несколько сотрудников могут вести разные списки.",
               "en": "Small shops record debts in notebooks or chat messages. Over time the records become hard to search, similar names get mixed up, the history is incomplete and several staff members may keep different lists."
             },
             {
+              "uz": "Debits POS-tizim yoki ERP oʻrnini bosmaydi. U bitta kundalik vazifaga qaratilgan: kim qancha qarzdor ekanini yozib qoʻyish va keyin bu maʼlumotni tez topish.",
               "ru": "Debits не заменяет POS-систему или ERP. Он сосредоточен на одной повседневной задаче: записать, кто и сколько должен, и потом быстро найти эту информацию.",
               "en": "Debits isn't a replacement for a POS or ERP system. It focuses on one everyday task: write down who owes how much, and find it again quickly later."
             }
@@ -626,30 +735,36 @@
         {
           "id": "approach",
           "title": {
+            "uz": "Qanday rejalashtirilgan",
             "ru": "Как это задумано",
             "en": "How it's meant to work"
           },
           "steps": [
             {
               "title": {
+                "uz": "Matn yoki ovoz bilan yozish",
                 "ru": "Запись текстом или голосом",
                 "en": "Text or voice entry"
               },
               "text": {
+                "uz": "Sotuvchi Telegramdagi botga xabar yozadi yoki ovozli xabar yuboradi.",
                 "ru": "Продавец будет писать или наговаривать сообщение боту в Telegram.",
                 "en": "The seller will type or dictate a message to a Telegram bot."
               },
               "why": {
+                "uz": "Nega: sotuvchiga hisob tizimini oʻrganmasdan operatsiyani tez yozib qoʻyish qulayroq.",
                 "ru": "Почему: продавцу удобнее быстро записать операцию, не изучая учётную систему.",
                 "en": "Why: the seller can record a transaction quickly without learning an accounting system."
               }
             },
             {
               "title": {
+                "uz": "Koʻrish uchun Mini App",
                 "ru": "Mini App для просмотра",
                 "en": "A Mini App for browsing"
               },
               "text": {
+                "uz": "Yozuvlarni Telegram ichidagi interfeysda koʻrish va tuzatish mumkin boʻladi.",
                 "ru": "Записи можно будет посмотреть и поправить в интерфейсе внутри Telegram.",
                 "en": "Records will be viewable and editable in an interface inside Telegram."
               },
@@ -657,24 +772,29 @@
             },
             {
               "title": {
+                "uz": "Roʻyxatdan oʻtmagan xaridorlar",
                 "ru": "Покупатели без регистрации",
                 "en": "Customers without sign-up"
               },
               "text": {
+                "uz": "Tizim har bir xaridorni roʻyxatdan oʻtkazishga majburlamasdan yozuvlarni farqlashga yordam berishi kerak.",
                 "ru": "Система должна помогать различать записи, не заставляя регистрировать каждого покупателя.",
                 "en": "The system should help tell records apart without making the shop register every customer."
               },
               "why": {
+                "uz": "Nega: xaridorda noyob identifikator boʻlmasligi mumkin, turli odamlarning ismlari esa bir xil boʻladi.",
                 "ru": "Почему: у покупателя может не быть уникального идентификатора, а имена у разных людей совпадают.",
                 "en": "Why: a customer may have no unique identifier, and different people share names."
               }
             },
             {
               "title": {
+                "uz": "Doʻkonlar maʼlumotlari ajratilgan",
                 "ru": "Данные магазинов разделены",
                 "en": "Separate data per shop"
               },
               "text": {
+                "uz": "Har bir savdo nuqtasi faqat oʻz yozuvlarini koʻrishi kerak.",
                 "ru": "Каждая торговая точка должна видеть только свои записи.",
                 "en": "Each shop should see only its own records."
               },
@@ -683,6 +803,7 @@
           ],
           "paragraphs": [
             {
+              "uz": "Mahsulot ishlab chiqilmoqda. Quyida u moʻljallangan asosiy ssenariy.",
               "ru": "Продукт в разработке. Ниже — основной сценарий, на который он рассчитан.",
               "en": "The product is in development. Below is the core flow it is built around."
             }
@@ -691,11 +812,13 @@
         {
           "id": "role",
           "title": {
+            "uz": "Mening rolim",
             "ru": "Моя роль",
             "en": "My role"
           },
           "paragraphs": [
             {
+              "uz": "Gʻoyani, foydalanuvchi ssenariylarini, arxitektura yondashuvini va texnik amalga oshirishni ishlab chiqyapman. Asosiy eʼtibor — soddalikka: sotuvchi murakkab hisob tizimini oʻrganmasdan operatsiyani tez qayd etishi kerak.",
               "ru": "Прорабатываю идею, пользовательские сценарии, архитектурный подход и техническую реализацию. Особое внимание — простоте: продавец должен быстро зафиксировать операцию, не изучая сложную учётную систему.",
               "en": "I'm working on the idea, user scenarios, architecture and implementation. The focus is simplicity: a seller should record a transaction quickly without learning a complex accounting system."
             }
@@ -704,6 +827,7 @@
         {
           "id": "tech",
           "title": {
+            "uz": "Texnologiyalar",
             "ru": "Технологии",
             "en": "Technology"
           },
@@ -719,6 +843,7 @@
             "Whisper"
           ],
           "note": {
+            "uz": "Loyiha ishlab chiqilmoqda va hali productionga chiqarilmagan.",
             "ru": "Проект в разработке и в production пока не запущен.",
             "en": "The project is in development and not running in production yet."
           }
@@ -729,72 +854,87 @@
       "slug": "real-estate",
       "name": "Real Estate",
       "role": {
+        "uz": "konsepsiya va arxitektura",
         "ru": "концепция и архитектура",
         "en": "concept and architecture"
       },
       "status": {
+        "uz": "ishlab chiqilmoqda",
         "ru": "в разработке",
         "en": "in development"
       },
       "titleLead": {
+        "uz": "Real Estate:",
         "ru": "Real Estate:",
         "en": "Real Estate:"
       },
       "titleResult": {
+        "uz": "Telegramdagi koʻchmas mulk agentligi ish joyi",
         "ru": "рабочее место агентства недвижимости в Telegram",
         "en": "a real estate agency's workspace inside Telegram"
       },
       "summary": {
+        "uz": "Agentlik obyektlari Telegram-kanallar, chatlar, qaydlar va jadvallar boʻylab tarqalib ketgan. Eʼlonlar takrorlanadi, maʼlumotlar eskiradi, xodimlarning kirish huquqlarini nazorat qilish qiyin, mijozga esa qidirish noqulay.",
         "ru": "Объекты агентства разбросаны по Telegram-каналам, чатам, заметкам и таблицам. Объявления дублируются, информация устаревает, доступ сотрудников трудно контролировать, а клиенту неудобно искать.",
         "en": "An agency's listings are scattered across Telegram channels, chats, notes and spreadsheets. Listings get duplicated, details go stale, staff access is hard to control and clients struggle to search."
       },
       "facts": [
         {
           "label": {
+            "uz": "turi",
             "ru": "тип",
             "en": "type"
           },
           "value": {
+            "uz": "oʻz SaaS loyiham",
             "ru": "собственный SaaS-проект",
             "en": "own SaaS project"
           }
         },
         {
           "label": {
+            "uz": "kim uchun",
             "ru": "для кого",
             "en": "for"
           },
           "value": {
+            "uz": "koʻchmas mulk agentliklari va xususiy rieltorlar",
             "ru": "агентства недвижимости и частные риелторы",
             "en": "real estate agencies and independent agents"
           }
         },
         {
           "label": {
+            "uz": "format",
             "ru": "формат",
             "en": "format"
           },
           "value": {
+            "uz": "Telegram-bot va Mini App",
             "ru": "Telegram-бот и Mini App",
             "en": "Telegram bot and Mini App"
           }
         },
         {
           "label": {
+            "uz": "rol",
             "ru": "роль",
             "en": "role"
           },
           "value": {
+            "uz": "konsepsiya, ssenariylar, arxitektura, SaaS-model",
             "ru": "концепция, сценарии, архитектура, SaaS-модель",
             "en": "concept, scenarios, architecture, SaaS model"
           }
         },
         {
           "label": {
+            "uz": "holat",
             "ru": "статус",
             "en": "status"
           },
           "value": {
+            "uz": "ishlab chiqilmoqda",
             "ru": "в разработке",
             "en": "in development"
           }
@@ -804,11 +944,13 @@
         {
           "id": "problem",
           "title": {
+            "uz": "Muammo",
             "ru": "Проблема",
             "en": "Problem"
           },
           "paragraphs": [
             {
+              "uz": "Obyektlar haqidagi maʼlumotlar Telegram-kanallar, chatlar, qaydlar va jadvallarda saqlanadi. Obyektlar va xodimlar koʻpaygan sari tartibni saqlash qiyinlashadi: eʼlonlar takrorlanadi, maʼlumotlar eskiradi, xodimlarning kirish huquqlarini nazorat qilish qiyin, mijozga esa koʻplab xabarlar orasidan obyekt qidirish noqulay.",
               "ru": "Информация об объектах хранится в Telegram-каналах, чатах, заметках и таблицах. Когда объектов и сотрудников становится больше, сложнее поддерживать порядок: объявления дублируются, информация устаревает, доступ сотрудников трудно контролировать, а клиенту неудобно искать объект среди множества сообщений.",
               "en": "Property information lives in Telegram channels, chats, notes and spreadsheets. As listings and staff grow, order is harder to keep: listings get duplicated, details go stale, staff access is hard to control and clients have to dig through countless messages to find a property."
             }
@@ -817,11 +959,13 @@
         {
           "id": "approach",
           "title": {
+            "uz": "Qanday rejalashtirilgan",
             "ru": "Как это задумано",
             "en": "How it's meant to work"
           },
           "paragraphs": [
             {
+              "uz": "Telegram-first SaaS: agentlikning ish vositalari bevosita Telegram ichida boʻlishi kerak.",
               "ru": "Telegram-first SaaS: рабочие инструменты агентства должны жить прямо в Telegram.",
               "en": "A Telegram-first SaaS: the agency's working tools are meant to live right inside Telegram."
             }
@@ -829,10 +973,12 @@
           "steps": [
             {
               "title": {
+                "uz": "Bot va Mini App",
                 "ru": "Бот и Mini App",
                 "en": "Bot and Mini App"
               },
               "text": {
+                "uz": "Bot — asosiy buyruqlar uchun, Mini App — mijoz, xodim va administrator interfeyslari uchun.",
                 "ru": "Бот — для основных команд, Mini App — для клиентского, рабочего и административного интерфейсов.",
                 "en": "A bot for the main commands, a Mini App for the client, staff and admin interfaces."
               },
@@ -840,10 +986,12 @@
             },
             {
               "title": {
+                "uz": "Agentlik uchun alohida makon",
                 "ru": "Отдельное пространство для агентства",
                 "en": "A separate space per agency"
               },
               "text": {
+                "uz": "Tashkilotlarning maʼlumotlari bir-biridan ajratilgan boʻlishi kerak.",
                 "ru": "Данные организаций должны быть изолированы друг от друга.",
                 "en": "Each organisation's data is to be isolated from the others."
               },
@@ -851,10 +999,12 @@
             },
             {
               "title": {
+                "uz": "Rollar va huquqlar",
                 "ru": "Роли и права",
                 "en": "Roles and permissions"
               },
               "text": {
+                "uz": "Rahbar xodimlarning kirish huquqlarini boshqara oladi.",
                 "ru": "Руководитель сможет управлять доступом сотрудников.",
                 "en": "The manager will control what staff can access."
               },
@@ -862,10 +1012,12 @@
             },
             {
               "title": {
+                "uz": "Obyektlar katalogi",
                 "ru": "Каталог объектов",
                 "en": "Property catalogue"
               },
               "text": {
+                "uz": "Mijoz obyektni xabarlar lentasidan emas, katalogdan qidiradi.",
                 "ru": "Клиент будет искать объект в каталоге, а не в ленте сообщений.",
                 "en": "Clients will search a catalogue instead of a message feed."
               },
@@ -876,36 +1028,44 @@
         {
           "id": "decisions",
           "title": {
+            "uz": "Nimalar ishlab chiqildi",
             "ru": "Что прорабатывалось",
             "en": "What was worked out"
           },
           "list": [
             {
+              "uz": "tashkilot modeli va maʼlumotlarni agentliklar boʻyicha ajratish;",
               "ru": "сущность организации и разделение данных по агентствам;",
               "en": "an organisation entity and data separated per agency;"
             },
             {
+              "uz": "SuperAdmin, Admin va xodim rollari;",
               "ru": "роли SuperAdmin, Admin и сотрудников;",
               "en": "SuperAdmin, Admin and staff roles;"
             },
             {
+              "uz": "agentlikni taklifnoma yoki maxsus token orqali roʻyxatdan oʻtkazish;",
               "ru": "регистрация агентства по приглашению или специальному токену;",
               "en": "agency sign-up by invitation or a special token;"
             },
             {
+              "uz": "obyektlar katalogi, xodim interfeysi va administrator paneli;",
               "ru": "каталог объектов, интерфейс сотрудника и административная панель;",
               "en": "a property catalogue, a staff interface and an admin panel;"
             },
             {
+              "uz": "sinov muddati va tarif darajalari;",
               "ru": "пробный период и тарифные уровни;",
               "en": "a trial period and pricing tiers;"
             },
             {
+              "uz": "ichki tashkilotlarni ochiq statistika va katalogdan chiqarib tashlash.",
               "ru": "исключение внутренних организаций из публичной статистики и каталога.",
               "en": "keeping internal organisations out of public stats and the catalogue."
             }
           ],
           "note": {
+            "uz": "Bu toʻliq amalga oshirilganini tasdiqlash emas, balki ishlab chiqilgan loyiha yechimlari roʻyxati.",
             "ru": "Это перечень проектных решений, которые прорабатывались, а не подтверждение полной реализации.",
             "en": "This is a list of design decisions that were worked out, not a claim that all of them are built."
           }
@@ -913,11 +1073,13 @@
         {
           "id": "role",
           "title": {
+            "uz": "Mening rolim",
             "ru": "Моя роль",
             "en": "My role"
           },
           "paragraphs": [
             {
+              "uz": "Konsepsiyani shakllantiryapman, foydalanuvchi ssenariylari, arxitektura yondashuvi va SaaS-modelni oʻylab chiqyapman. Ishning muhim qismi — agentlikka boshlanishda haqiqatan kerak boʻladigan minimal funksiyalar toʻplamini aniqlash.",
               "ru": "Формирую концепцию, продумываю пользовательские сценарии, архитектурный подход и SaaS-модель. Важная часть работы — определить минимальный набор функций, который действительно нужен агентству на старте.",
               "en": "I'm shaping the concept, user scenarios, architecture and SaaS model. A key part of the work is deciding the minimum set of features an agency actually needs at the start."
             }
@@ -930,22 +1092,27 @@
       "published": false,
       "name": "Alime-med",
       "role": {
+        "uz": "muallif",
         "ru": "автор",
         "en": "author"
       },
       "status": {
+        "uz": "aniqlanmoqda",
         "ru": "уточняется",
         "en": "to be confirmed"
       },
       "titleLead": {
+        "uz": "Alime-med:",
         "ru": "Alime-med:",
         "en": "Alime-med:"
       },
       "titleResult": {
+        "uz": "qaydlar, materiallar va fotosuratlar bir joyda",
         "ru": "заметки, материалы и фотографии в одном месте",
         "en": "notes, materials and photos in one place"
       },
       "summary": {
+        "uz": "Qaydlar, materiallar va fotosuratlarni saqlash uchun shaxsiy loyiha. Eʼlon qilishdan oldin funksiyalarning haqiqiy toʻplamini aniqlashtirish kerak.",
         "ru": "Персональный проект для хранения заметок, материалов и фотографий. Перед публикацией нужно уточнить фактический набор функций.",
         "en": "A personal project for keeping notes, materials and photos. The actual feature set needs to be confirmed before publishing."
       }

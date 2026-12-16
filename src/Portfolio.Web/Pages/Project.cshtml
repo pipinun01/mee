@@ -8,7 +8,7 @@
     ViewData["Description"] = p.Summary.Ru;
 }
 <section class="case-top wrap" data-enter aria-labelledby="case-title">
-  <a class="tlink fade" style="--i:0" href="/#cases">@Icons.ArrowBack<span l="@(new L("Все проекты", "All projects"))"></span></a>
+  <a class="tlink fade" style="--i:0" href="/#cases">@Icons.ArrowBack<span l="@(new L("Все проекты", "All projects", "Barcha loyihalar"))"></span></a>
   <h1 id="case-title" data-split>
     <span class="line"><span l="@p.TitleLead.Append(" ")"></span></span>
     <span class="line"><span class="result" l="@p.TitleResult"></span></span>
@@ -35,7 +35,7 @@
 
 <div class="case-body wrap">
   <nav class="toc" aria-label="Оглавление">
-    <span class="mono" l="@(new L("на странице", "on this page"))"></span>
+    <span class="mono" l="@(new L("на странице", "on this page", "ushbu sahifada"))"></span>
     @foreach (var s in p.Sections)
     {
       <a href="#@s.Id" data-spy l="@s.Title"></a>
@@ -97,7 +97,7 @@
         }
         @if (s.Note is not null)
         {
-          <p class="note"><span class="mono" l="@(new L("заметка", "note"))"></span><span l="@s.Note"></span></p>
+          <p class="note"><span class="mono" l="@(new L("заметка", "note", "izoh"))"></span><span l="@s.Note"></span></p>
         }
       </section>
     }
@@ -105,9 +105,9 @@
     @if (next is not null)
     {
       <a class="next ruled wide" href="/projects/@next.Slug" data-reveal>
-        <span class="mono fade" l="@(new L("следующий проект", "next project"))"></span>
+        <span class="mono fade" l="@(new L("следующий проект", "next project", "keyingi loyiha"))"></span>
         <h2 class="title" data-split style="--d:120ms"><span l="@next.TitleLead.Append(" ")"></span><span class="result" l="@next.TitleResult"></span></h2>
-        <span class="more fade" style="--i:3"><b l="@(new L("Подробнее", "Read more"))"></b>@Icons.Arrow</span>
+        <span class="more fade" style="--i:3"><b l="@(new L("Подробнее", "Read more", "Batafsil"))"></b>@Icons.Arrow</span>
       </a>
     }
   </article>
