@@ -1,0 +1,16 @@
+# Настройки для VPS: порт наружу не открывается, сайт работает за общим Caddy
+# (/srv/edge) в docker-сети edge. Запуск на сервере:
+#   docker compose -p mee -f docker-compose.yml -f compose.prod.yml up -d --build
+services:
+  portfolio:
+    container_name: mee-app
+    ports: !reset []
+    environment:
+      Site__BaseUrl: https://mee.esar.uz
+      # Caddy передаёт X-Forwarded-Proto/For: без этого сайт считает, что работает по http
+      ASPNETCORE_FORWARDEDHEADERS_ENABLED: "true"
+    networks: [edge]
+
+networks:
+  edge:
+    external: true

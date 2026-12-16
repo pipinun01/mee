@@ -59,3 +59,16 @@ docker compose up --build                     # http://localhost:8080
 - [ ] Адрес сайта для sitemap — `Site:BaseUrl` в appsettings.json или переменная `Site__BaseUrl`
 - [ ] Английские тексты — черновой перевод, стоит вычитать
 - [ ] Реальные истории «было → стало» по BePro, Lekko, UZINFOCOM (раздел 11 контент-базы) — для них в вёрстке есть блоки с цифрами из макета
+
+## Деплой на VPS (mee.esar.uz)
+
+Сайт живёт в `/srv/mee` на VPS и работает за общим Caddy из `/srv/edge` (docker-сеть `edge`).
+
+Обновить сайт:
+
+```bash
+cd /srv/mee && git pull && docker compose -p mee -f docker-compose.yml -f compose.prod.yml up -d --build
+```
+
+Тексты (`content.json`), портрет и резюме подключены как тома: после `git pull` они меняются без пересборки.
+Блок домена в `/srv/edge/Caddyfile`: `mee.esar.uz { encode zstd gzip; reverse_proxy mee-app:8080 }`.
